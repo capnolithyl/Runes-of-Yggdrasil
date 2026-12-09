@@ -2,7 +2,7 @@
 
 **A Norse-inspired turn-based tactics game about summoning creatures, breaking runic arrows, and capturing territory.**
 
-> **Game design reference · v0.2 · December 8, 2026**  
+> **Game design reference · v0.3 · December 8, 2026**  
 > This document describes the agreed gameplay and identifies provisional prototype rules and unresolved decisions. It is intended to be the gameplay source of truth for future development. Newer rules here override older brainstorming notes.
 
 **Technical implementation:** [Unity 6 / URP development plan](docs/UNITY_TECH_STACK.md). This document is the source of truth for gameplay rules; the technical plan defines the traditional Unity engine, asset workflow, architecture, AI-assisted development, and mobile roadmap. The Unity Spark prototype follows the gameplay rules in this README and the platform-specific architecture in §18; older technical notes do not override these rules.
@@ -267,11 +267,11 @@ Abilities should modify existing mechanics rather than add a large parallel syst
 
 **Agreed:** Players earn cumulative victory points from currently owned tiles. Territory never generates extra AP. The primary objective is cumulative scoring, not instantly owning 51% of the map or merely destroying the opponent's deployed army.
 
-**Prototype defaults:** At the end of each full round (after both Summoners have completed their turns), both players simultaneously gain 1 point per currently owned tile. Neutral tiles score zero. Ownership, not occupation, determines points. The default victory threshold is **100 cumulative points**, configurable in match creation.
+**Agreed, v0.3 — individual turn scoring with round-end victory:** At the end of each player's turn, award only that player 1 victory point per tile they currently own. Neutral tiles score zero. Ownership, not occupation, determines points. Points already awarded are cumulative and are not removed when a tile is subsequently captured. The default victory threshold is **100 cumulative points**, configurable in match creation. This replaces v0.2 simultaneous round-end scoring as the default rule, not as a player-facing option.
 
-Example: Blue owns 17 tiles and Red 12 at the end of a round. Blue gains 17 points and Red gains 12. Both still receive the same fixed AP next turn.
+Example: Blue owns 17 tiles when ending its turn and receives 17 points immediately. Red then plays and owns 12 tiles when ending its turn, receiving 12 points. If Red recaptures a tile Blue scored earlier in the round, both may earn a point from that tile in their respective scoring steps. Both still receive the same fixed AP next turn.
 
-**Agreed resolution:** Once either score reaches or exceeds the configured threshold, the higher cumulative score wins; identical scores at or above the threshold result in a draw. Scores are not capped at the threshold. If neither qualifies, continue. For example, if Blue and Red reach 107 and 104 in the same scoring step, Blue wins. No overtime is needed.
+**Agreed resolution:** Score-based victory is evaluated only after the second player has ended their turn and received their points for that round. Reaching the threshold on the first player's turn does not end the match; the second player still receives their full turn and scoring opportunity, unless total elimination ends the match earlier. At round completion, if either score reaches or exceeds the configured threshold, the higher cumulative score wins; identical scores at or above the threshold result in a draw. Scores are not capped at the threshold. If neither qualifies and the round limit has not been reached, continue. For example, if Blue reaches 107 on its turn and Red reaches 104 on its turn, Blue wins at round end; if Red reaches 110, Red wins. No overtime or additional round-end scoring is needed.
 
 ### Total elimination
 
@@ -282,13 +282,13 @@ A player loses immediately if **both** conditions hold:
 
 A player with no creatures can continue if they have an empty owned tile, even if they have insufficient AP at that moment. A player with creatures can continue even if they own no territory. A player with no creatures whose remaining owned tiles are all occupied by enemies loses: ownership and occupation are distinct, and blockading can therefore cause elimination without capture.
 
-Check elimination at the end of each fully resolved committed action, including all resulting counterattacks and required choices, even during the opponent's turn. Do not check during provisional movement, rotation, intermediate combat states or animations. Elimination takes precedence over subsequent round-end scoring. There are no emergency reactions or reactive spells to prevent it. Simultaneous elimination of both players, if reachable, remains an open edge case; do not silently decide a winner.
+Check elimination at the end of each fully resolved committed action, including all resulting counterattacks and required choices, even during the opponent's turn. Do not check during provisional movement, rotation, intermediate combat states or animations. Elimination takes precedence over subsequent turn-end scoring and round-end victory evaluation. There are no emergency reactions or reactive spells to prevent it. Simultaneous elimination of both players, if reachable, remains an open edge case; do not silently decide a winner.
 
 ### Match length and first-player balance
 
-Match creation should support an optional round limit, with no round limit by default. When a configured limit is reached, finish the full round, award points normally, and end the match with the higher cumulative score winning or equal scores drawing. No separate stalemate detector for the prototype.
+Match creation should support an optional round limit, with no round limit by default. When a configured limit is reached, finish the full round with both individual turn-end scoring steps completed, then end the match with the higher cumulative score winning or equal scores drawing. Do not award extra points at the round boundary. No separate stalemate detector for the prototype.
 
-Randomize the first player each match without compensation. Full-round scoring gives each player equal turn counts before a score-based win; the second player may still benefit from acting immediately before scoring. Test turn-order balance before adding compensation.
+Randomize the first player each match without compensation. Individual turn-end scoring removes the specific v0.2 advantage of the second player being able to recapture a contested tile before either player scores. Deferring victory evaluation to round end preserves equal completed turn counts for score-based wins. Other turn-order advantages may remain; measure first-player and second-player win rates separately before considering compensation.
 
 ## 14. A sample turn
 
@@ -298,14 +298,16 @@ Randomize the first player each match without compensation. Full-round scoring g
 4. **Capture:** Blue spends 1 AP to capture all eligible adjacent tiles indicated by the wolf's surviving arrows. An enemy-occupied tile remains protected. The wolf is **exhausted**.
 5. **Summon:** One newly captured empty tile is now friendly territory. If Blue has enough unused capacity, it may spend 4 AP to summon a 4-cost creature directly there. That creature enters **exhausted**.
 6. **Other units act:** Blue can spend remaining AP activating **different non-exhausted creatures**, each ending in Attack, Capture or Wait.
-7. **End:** Red starts its turn with the same 10 AP budget and plays by the same rules.
-8. **Score:** After Red finishes, both gain points for their owned tiles. If the score target or configured round limit is met, apply §13; otherwise begin another round. Total elimination can end the match earlier.
+7. **End / score:** Blue ends its turn and immediately gains 1 point per owned tile. Red starts its turn with the same 10 AP budget and plays by the same rules, even if Blue has already reached the score target.
+8. **Round completion:** Red ends its turn and gains 1 point per tile it owns at that moment. Evaluate the score target and optional round limit under §13 without awarding additional points; otherwise begin another round. Total elimination can end the match earlier.
 
 The central choice each turn: **expand your army, reposition it, damage the enemy, or commit creatures to capturing territory**.
 
 ## 15. AI and UX requirements for skirmish
 
 The AI must use the same commands, legality checks, AP, capacity, summoning restrictions, arrow patterns, activation, exhaustion, movement allowance, dismissal, combat, and capture rules as the human. Start with one heuristic difficulty level using legal-action generation and weighted evaluation; value tile gains, good forward summons, favorable attacks, avoiding counterattacks, preserving critical arrows, blockading and threatening the opponent's scoring. Keep evaluation weights and planning depth configurable for future difficulty levels. Difficulty should come from decision quality, not extra resources or altered combat rules.
+
+**Scoring integration (v0.3):** AI evaluation must value territory captured on its own turn for immediate turn-end points; an opponent's potential retake affects future ownership and the opponent's score, not points already earned. Evaluate score races through the round-end victory check, including the remaining turn when the first player crosses the threshold. Update scoring events, HUD, action log and automated tests. Re-establish AI benchmarks under v0.3 with matched seeds/configurations and record the first-player/second-player results separately. Preserve v0.2 benchmarks as historical data; do not treat cross-ruleset scores or win rates as direct measures of AI improvement.
 
 The UI should always show current player, turn/round, AP, used/total capacity, scores, tile owners, creature arrows (including missing ones), current/max armor, combat style, remaining/max movement and exhaustion. Selecting a creature should highlight legal movement, attack targets, and all eligible Capture tiles. Previews should show expected **1/2/4 armor damage**, possible arrow breaks, and whether a defender can counterattack. Controller choices must be made by their owner, and Berserker randomness should be explicit (§10).
 
@@ -330,7 +332,7 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 | Map size, starting territories, first-player balance | **Prototype default** | 7×7; three middle back-row tiles per player; no initial creatures; random first player without compensation. Balance remains subject to testing. |
 | Exact unit list, armor/capacity/arrows, movement range | **Prototype default/open** | Seven provisional test creatures in §2; final stats and unique abilities remain open. |
 | Spells, shields, buffs, targeting, ability AP costs | **Open** | Build only explicitly specified effects. |
-| Match length, score ties, stalemates | **Agreed/prototype default** | Configurable threshold (100 default), optional round limit, highest score wins and exact ties draw; no separate stalemate detector. |
+| Match length, score ties, stalemates | **Agreed/prototype default** | Individual turn-end scoring; round-end victory check; configurable threshold (100 default), optional round limit, highest score wins and exact ties draw; no separate stalemate detector. |
 | Total elimination | **Agreed** | No living creatures and no empty owned summoning tile after a complete committed action. Simultaneous elimination of both players remains open. |
 | Interleaving unit movement | **Replaced** | One activation at a time; Attack/Capture/Wait commits and exhausts. |
 | Reactive spells / quick effects | **Deferred / not baseline** | No interruptions or rescue effects; future refresh spells may modify exhaustion and movement. |
@@ -345,7 +347,7 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 - Is unrestricted deep-territory summoning tactical or oppressive?
 - Does activation and exhaustion make the Attack/Capture/Wait choice genuinely interesting? Do movement limits distinguish creature roles?
 - Is zero-AP dismissal balanced, given that exhausted creatures cannot be dismissed?
-- Are first-player and second-player outcomes balanced under round-end scoring? Is blockading a fair alternative to capturing territory?
+- Are first-player and second-player outcomes balanced under individual turn-end scoring with round-end victory checks? Is blockading a fair alternative to capturing territory?
 - Does armor-reset arrow destruction create enough attrition without dragging matches out?
 - Is the target score and board size appropriate for short skirmishes?
 - What specific, constrained combo mechanic would be fun without an unfair cascade?
@@ -371,7 +373,9 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 - [ ] Capture spends 1 AP and flips all eligible arrow-directed adjacent tiles; enemy-occupied tiles are skipped, friendly-occupied targets allowed, and the tile under the creature is not automatically captured.
 - [ ] Ownership persists when creatures move, rotate, die, are dismissed or lose arrows. No adjacency-to-owned-territory requirement, passive capture or territory-generated AP.
 - [ ] Check total elimination after each complete committed action, including counterattacks; no premature checks on reversible movement or intermediate combat.
-- [ ] Score both sides simultaneously at round end; configurable victory threshold and optional round cap; higher total wins, equal qualifying totals draw.
+- [ ] Award only the ending player points for their currently owned tiles; verify that recapture does not remove previously earned points and no duplicate points are awarded at the round boundary.
+- [ ] First player crossing the threshold does not prematurely end the match; second player scores normally, then higher qualifying total wins or equal totals draw. Verify threshold overshoot, round cap with scores below threshold, and immediate elimination precedence.
+- [ ] AI, HUD, scoring events and logs reflect individual turn scoring; benchmark comparisons use the same rules version and report turn-order balance.
 - [ ] Contextual UI only offers relevant legal actions; human and AI commands are validated by the same rules engine.
 - [ ] Same initial configuration, seed and recorded commands reproduce the same gameplay results under the same rules/data version.
 
@@ -404,6 +408,6 @@ Each phase should preserve previously tested behavior and report assumptions or 
 
 ### Source-of-truth note
 
-**This README reflects the newest agreed design.** Never silently substitute previously discussed passive influence, enemy-monster conversion, automatic arrow recovery, unrestricted spawning on neutral tiles, or territory-generated AP. The December 8, 2026 Spark questionnaire decisions supersede conflicting v0.1 rules, notably unrestricted interleaving of creature actions and the absence of a total elimination condition. When an item is marked *open*, log a design decision before building it as a permanent rule.
+**This README reflects the newest agreed design.** Never silently substitute previously discussed passive influence, enemy-monster conversion, automatic arrow recovery, unrestricted spawning on neutral tiles, or territory-generated AP. The December 8, 2026 Spark questionnaire decisions supersede conflicting v0.1 rules, notably unrestricted interleaving of creature actions and the absence of a total elimination condition. The later December 8 v0.3 decision replaces v0.2 simultaneous round-end scoring with individual turn-end scoring and round-end victory evaluation. When an item is marked *open*, log a design decision before building it as a permanent rule.
 
 **Every arrow matters. Every tile matters.**
