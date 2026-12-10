@@ -74,13 +74,13 @@ Build the grid from original modular stone tiles; surround it with detailed natu
 | [LowPoly WinterPack Lite](https://assetstore.unity.com/packages/3d/environments/fantasy/lowpoly-winterpack-lite-352926) | **Free** | 7 prefabs; Unity 6-compatible listing; convenient winter decoration. |
 | [Kenney Holiday Kit](https://kenney.nl/assets/holiday-kit) | **Free (CC0)** | 100 winter/holiday 3D files; some pieces may feel too Christmas-specific. |
 
-## Animated creatures and Summoner models
+## Animated creatures and Shaman models
 
 | Pack | Price | Why it fits |
 | --- | ---: | --- |
 | [Quaternius Ultimate Monsters](https://quaternius.com/packs/ultimatemonsters.html) | **Free** | **50 animated monsters**, strong placeholder collection for giants, beasts and fantasy enemies. |
 | [Quaternius Ultimate Animated Animal Pack](https://quaternius.com/packs/ultimateanimatedanimals.html) | **Free** | **12 animals with 12+ animations each**, including attack, walk, and death; good test of the wolf/bear-style unit workflow. Verify which species are actually present after download. |
-| [Quaternius Ultimate Animated Character Pack](https://quaternius.com/packs/ultimatedanimatedcharacter) | **Free** | 50+ animated humanoid characters, plausible Summoner placeholders. |
+| [Quaternius Ultimate Animated Character Pack](https://quaternius.com/packs/ultimatedanimatedcharacter) | **Free** | 50+ animated humanoid characters, plausible Shaman placeholders. |
 | [Low Poly Animated Fantasy Creatures](https://assetstore.unity.com/packages/3d/animations/low-poly-animated-fantasy-creatures-292803) (polyperfect) | **$100 regular listing** | **44 rigged/animated fantasy creatures**, including snow bear, frost stag, undead, skeletons, dragon and others; 224 animations and URP support. Sales were observed but are not a reliable budget assumption. |
 | [Wolf - animated animal](https://assetstore.unity.com/packages/3d/characters/animals/wolf-animated-animal-343894) (Mixall) | **$19.99 regular; $9.99 promotion observed** | Standalone rigged PBR wolf. Test rig and material before depending on it. |
 | [Enemy Low Poly #02 - Wolf Variation](https://assetstore.unity.com/packages/3d/characters/animals/enemy-low-poly-02-wolf-variation-327021) (Sr_bodinho) | **$4.99** | Four stylized wolf variants and 8 animations; inexpensive option if they match art direction. |
