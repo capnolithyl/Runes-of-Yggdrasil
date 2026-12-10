@@ -22,7 +22,7 @@
 | Pack Tactics | If the attacking Spirit Wolf has a usable arrow pointing at an allied creature, the attacked enemy cannot counterattack. | Proposed initial interpretation: adjacent ally in a cardinal direction, any allied creature rather than only wolves; exhausted allies qualify. Check at combat initiation. |
 | Retaliation | Candidate earlier design: resolve a legal counterattack before the incoming attack. | Reconsider under simultaneous damage resolution; it would require a distinct preemptive effect to remain meaningful. |
 | Cleave | Break up to two arrows with a successful attack. | Arrow selection order, Armor interaction, excess breaks and cost. |
-| Ambush | Prevent enemy counterattacks when initiating an attack. | Differentiate from conditional Pack Tactics; assignment and limitations TBD. |
+| Ambush | Automatically attack an enemy creature entering the ambusher's legal attack range. | Reaction timing, frequency, AP/exhaustion, counters, interrupted movement, visibility and undo remain open. This replaces the earlier counter-suppression concept; Pack Tactics retains that role. |
 | Regeneration | Restore a broken arrow under a defined condition. | Trigger, frequency, targeting and limits TBD. |
 
 A friendly-fire Whirlwind can intentionally sacrifice an exhausted or damaged ally, free capacity and allow a replacement to be summoned under the normal AP/ownership/exhaustion rules. It must not generate RP for damaging or killing allies. Preserve ordinary friendly dismissal; Whirlwind's tactical benefit is combining sacrifice with enemy damage in one attack. Do not finalize friendly fire or make sacrifice a requirement yet.
@@ -50,7 +50,7 @@ The existing baseline resolves the initiating hit, applies any arrow break or ki
 Proposed transaction:
 
 1. Validate and commit the initiating attack under the current AP, arrow and range rules. Snapshot participating creatures, usable arrows, positions and relevant ability states.
-2. Determine whether the defender can counterattack from that snapshot, including the return arrow and any range requirement, regardless of exhaustion. Pack Tactics or Ambush can suppress this otherwise legal counter. A defender without a legal return direction still does not counter.
+2. Determine whether the defender can counterattack from that snapshot, including the return arrow and any range requirement, regardless of exhaustion. Pack Tactics can suppress this otherwise legal counter. A defender without a legal return direction still does not counter.
 3. Determine both attack and counter outcomes (including any arrow choices and ability modifiers) without mutating either creature's arrow state.
 4. Apply the outcomes together: consume applicable Armor charges in armorless mode, break arrows, remove creatures that lose their last intact arrow, update capacity, then award any legal RP and finish the activation. For a numerical-armor comparison, calculate both damage outcomes from the pre-exchange state and apply the ordinary armor/reset rules together. No counter-counterattack.
 
@@ -62,10 +62,10 @@ Test simultaneous resolution independently with numerical armor and with armorle
 
 Proposed optional game setting, not a default rule. Neutral and enemy-owned tiles are hidden unless adjacent to one of the player's creatures. This gives low-cost mobile creatures such as Wisps a meaningful scouting role without requiring a dedicated ability.
 
-Initial interpretation for prototyping (subject to confirmation):
-- Own territory and own creatures remain visible; a creature reveals its own tile and the four cardinally adjacent tiles independent of intact arrow orientation. Neutral/enemy tile ownership and occupants are concealed outside this visibility area. The board grid itself is always visible.
-- Recompute visibility after committed movement, summoning, removal and relevant changes; normal capture, movement, AP and scoring rules remain unchanged.
-- Open decisions: diagonal visibility, whether previously explored tiles retain last-known ownership or become completely hidden again, enemy visibility on owned tiles, information revealed by long-range attacks, hidden blockers, scoreboard information, and how to handle provisional movement/undo without free scouting.
+Visibility and undo design decisions (December 9, 2026):
+- Own territory and own creatures remain visible; a creature reveals its own tile and the four cardinally adjacent tiles independent of intact arrow orientation or damage. This independence is agreed; cardinal adjacency is the initial candidate. Neutral/enemy tile ownership and occupants are concealed outside this visibility area. The board grid itself is always visible.
+- Recompute visibility during movement, including provisional movement, as well as summoning, removal and relevant changes. In fog-of-war mode, undo may restore position but does not refund AP spent on the undone movement; scouting and retreating are allowed at that cost. Normal undo refunds remain unchanged with fog of war disabled. Exact rotation refund and movement allowance handling remain open.
+- Open decisions: diagonal visibility, whether previously explored tiles retain last-known ownership or become completely hidden again, enemy visibility on owned tiles, information revealed by long-range attacks, hidden blockers, scoreboard information, and how Ambush interrupts provisional movement and interacts with undo. Do not allow undo to erase a resolved enemy reaction without an explicit rule.
 - AI and player clients should use the same permitted information; presentation masking alone is insufficient for multiplayer. Authoritative rules still validate hidden occupancy and avoid revealing it through illegal-command feedback beyond the intended rules.
 
 Keep fog of war off during core balance tests. Test it separately after base combat and territory rules stabilize.
@@ -73,3 +73,15 @@ Keep fog of war off during core balance tests. Test it separately after base com
 ## Suggested controlled playtests
 
 Keep spells and special creature abilities disabled for the initial comparison of sequential vs simultaneous resolution under both numerical armor and armorless combat. Then enable small ability sets one at a time, including Pack Tactics and consumable Armor, and compare to the baseline. Include equal starting territory and the proposed fourth starting tile for Player 2 (wider deployment), using identical AP/capacity for both players. Compare territorial and aggressive policies, first-player win rate, attack frequency, mutual kills, capacity exchange, creature selection, VP and RP. Fog of war is a separate optional-mode experiment. Revisit Shaman kits only after choosing the combat model.
+
+## Sequential versus simultaneous armorless combat: heuristic results (December 9, 2026)
+
+1,800 executed independent Python matches, 300 matched seeds per configuration, both aggressive policies, per-tile capture, no numerical armor, no abilities, no Shaman powers or fog of war. The sequential runs reproduced the earlier aggressive-layout results. Simultaneous eligibility is evaluated before arrow destruction; AI forecasts account for the new counter rule.
+
+| Layout | Sequential P1/P2/draw | Simultaneous P1/P2/draw | Mean VP margin (P1 minus P2), sequential → simultaneous |
+| --- | --- | --- | --- |
+| Symmetric | 274/23/3 | 222/75/3 | 39.84 → 23.62 |
+| Wider P2 deployment | 242/54/4 | 201/98/1 | 24.06 → 12.89 |
+| Forward P2 deployment | 237/60/3 | 220/77/3 | 21.96 → 19.16 |
+
+Wider simultaneous deployment produced 35.65 initiated attacks and 6.39 counters per match, versus 40.56 and 4.33 sequentially. Simultaneous combat reduces initiative bias without solving it (67% first-player wins even in the best tested layout). Test consumable Armor and other abilities separately; these results are heuristic, not Spark balance verification. The AI favors cheap recruitment, omits dismissal and uses a shallow action evaluation. No baseline gameplay change is approved.
