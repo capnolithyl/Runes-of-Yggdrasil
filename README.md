@@ -253,7 +253,7 @@ An owned tile can immediately become a legal summoning location if empty and the
 
 **Agreed design direction (December 9, 2026); implementation pending.** Preserve the v0.3 playable baseline for comparisons. Territory wins the game; combat earns the power to change the game. Spells must be desirable enough to motivate fighting and reward or enable further engagements, not replace combat or accelerate passive expansion.
 
-Each Shaman has a **minor spell**, a **major spell**, and an optional **passive**. Both spells draw on one RP pool; costs are individually authored per Shaman. Shaman identities use Norse-inspired titles, not personal names. No capture-specialist (Sami-style) Shaman is planned. The eight provisional kits and terminology are in [SHAMAN_DESIGN.md](docs/SHAMAN_DESIGN.md); do not treat unresolved effects, names, targets or numbers as approved final balance.
+Each Shaman has a **minor spell**, a **major spell**, and an optional **passive**. Both spells draw on one RP pool; costs are individually authored per Shaman. Shaman identities use Norse-inspired titles, not personal names. No capture-specialist (Sami-style) Shaman is planned. The eight provisional kits, initial base minor/major RP prices (2–4 / 7–12 RP), and terminology are in [SHAMAN_DESIGN.md](docs/SHAMAN_DESIGN.md#provisional-base-spell-prices); do not treat unresolved effects, names, targets or numbers as approved final balance.
 
 ### Rune Point economy
 
@@ -277,7 +277,7 @@ Each Shaman has a **minor spell**, a **major spell**, and an optional **passive*
 
 Implement configurable cumulative spell-cost escalation from the start. A rate of 0 must disable escalation without disabling spellcasting. Both minor and major casts increase a shared per-Shaman cast count, and both future spell costs and the RP cap increase together. Preserve fractional prices and the RP remaining after a minor cast; increasing the cap never grants free RP.
 
-Prototype formula to test (not final): current cost = base cost × (1 + cast count × fatigue rate). Pay the pre-cast cost, then increment the count and recalculate both prices and the cap. For example, a 3 RP minor costs 3.6 after one cast with a 20% rate. The exact rate is TBD; 0 is a valid baseline setting. Expose fatigue rate, counterattack multiplier and reward coefficients in development Tweaks/match configuration; potential custom-game settings later. Record settings in match/replay data. Keep base minor price positive and below base major price.
+Prototype formula to test (not final): current cost = base cost × (1 + cast count × fatigue rate). Pay the pre-cast cost, then increment the count and recalculate both prices and the cap. For example, a 3 RP minor costs 3.6 after one cast with a 20% rate. The exact rate is TBD; test 0 and 0.20 as baseline and escalation candidates, respectively. Expose fatigue rate, counterattack multiplier and reward coefficients in development Tweaks/match configuration; potential custom-game settings later. Record settings in match/replay data. Keep base minor price positive and below base major price.
 
 ### Effects and vocabulary
 
@@ -365,6 +365,8 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 | Multi-tile giants, terrain, special tiles | **Deferred** | Keep the initial board simple. |
 
 ### Questions for playtesting
+
+- Does armor durability (including full armor resets and one break per hit) make nonlethal combat too costly relative to capturing and recurring VP? Measure hits/activations to first break and kill, AP/VP opportunity cost, and match length before adjusting armor or arrow counts. RP should encourage combat, not mask an otherwise unrewarding core action. Test durability independently of capture pricing and spells; see [Shaman balance notes](docs/SHAMAN_DESIGN.md#durability-versus-territory-opportunity-cost).
 
 - Can swarms overwhelm large creatures by covering too much ground? Is a giant worth 8–10 capacity?
 - Is 1 AP to capture *all* eligible arrow-facing tiles too efficient?
