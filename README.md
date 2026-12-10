@@ -372,6 +372,16 @@ Evaluate direct arrow destruction (one arrow per successful attack/counterattack
 
 A 9-cost Jötunn occupies 90% of standard capacity, allowing at most one Wisp alongside it. With armor removed, the 6-cost Cave Bear has identical arrow layout and combat style, higher movement (2 vs 1), and lower cost. Four successful hits from 1-cost Wisps could destroy a full-arrow Jötunn, although actual attack access, movement/AP, arrow choice and counterattacks constrain the exchange. High-cost creatures need a meaningful tactical payoff for lost activation count, summoning tempo and board presence. Do not merely make them unkillable. If armorless combat is adopted, design creature-specific roles/abilities (e.g. Armor absorbing one hit or Reach) and/or revise costs before finalizing the roster. These are concepts, not approved mechanics. Test swarm vs elite compositions, actual AP exchange, voluntary recruitment rates, damage/arrow breaks, territory and win rates; retune RP and affected Shaman kits after selecting combat rules. No creature stat changes or removal of armor are approved yet.
 
+### Creature abilities, simultaneous combat and fog of war (proposed)
+
+See [Creature abilities and armorless combat](docs/CREATURE_ABILITIES.md) for the candidate ability pool and roster, including Armor X, Reach X, Whirlwind (optional friendly fire), Canto X, Jump, and Spirit Wolf Pack Tactics: an attacking wolf with a usable arrow pointing at an ally suppresses the defender's counterattack.
+
+Separately test simultaneous combat resolution: establish attack and counterattack eligibility from the pre-exchange state, then apply damage and arrow destruction together. A legally oriented defender can counter even if the initiating hit would break its return arrow or kill it. Pack Tactics is an explicit exception. Compare both armor models and both resolution orders without creature abilities first; then test individual abilities. No change to the baseline rules is implied.
+
+Optional fog of war is a separate future match-mode experiment: neutral and enemy-owned tiles outside a creature's adjacent visibility are hidden. Exact visibility, hidden-information validation and undo behavior remain open. Keep this disabled during base balance testing.
+
+For first-player balance, compare symmetric starting territory to a fourth starting tile for the second player (especially wider back-row deployment) while preserving equal AP and capacity. Avoid assuming that territorial-only balance generalizes to aggressive play.
+
 ### Additional playtest questions
 
 - Does armor durability (including full armor resets and one break per hit) make nonlethal combat too costly relative to capturing and recurring VP? Measure hits/activations to first break and kill, AP/VP opportunity cost, and match length before adjusting armor or arrow counts. RP should encourage combat, not mask an otherwise unrewarding core action. Test durability independently of capture pricing and spells; see [Shaman balance notes](docs/SHAMAN_DESIGN.md#durability-versus-territory-opportunity-cost).
