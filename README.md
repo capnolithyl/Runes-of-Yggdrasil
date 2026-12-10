@@ -366,6 +366,14 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 
 ### Questions for playtesting
 
+### Armorless combat experiment and creature viability (proposed)
+
+Evaluate direct arrow destruction (one arrow per successful attack/counterattack) without numerical armor, using both capture pricing rules and no Shaman powers or creature abilities initially. Preserve the existing armor rules as a reversible baseline. See the independent [Python comparison script](scripts/yggdrasil_armor_sim.py); run from the repository root with `python scripts/yggdrasil_armor_sim.py 60 armor_results.json` (18 scenarios × 60 seeds = 1,080 matches; Python 3.8+, standard library only). This shallow heuristic experiment uses a 20-round safety limit, omits dismissal, retains baseline absolute Tactician arrow priority, and favors cheap recruits; it does not establish actual Spark balance. In the recorded 60-seed runs, no Jötunn was voluntarily recruited in any of the 12 unrestricted scenarios, with or without armor. Heavy-start scenarios force initial heavy recruitment, so are not evidence of voluntary viability.
+
+A 9-cost Jötunn occupies 90% of standard capacity, allowing at most one Wisp alongside it. With armor removed, the 6-cost Cave Bear has identical arrow layout and combat style, higher movement (2 vs 1), and lower cost. Four successful hits from 1-cost Wisps could destroy a full-arrow Jötunn, although actual attack access, movement/AP, arrow choice and counterattacks constrain the exchange. High-cost creatures need a meaningful tactical payoff for lost activation count, summoning tempo and board presence. Do not merely make them unkillable. If armorless combat is adopted, design creature-specific roles/abilities (e.g. Armor absorbing one hit or Reach) and/or revise costs before finalizing the roster. These are concepts, not approved mechanics. Test swarm vs elite compositions, actual AP exchange, voluntary recruitment rates, damage/arrow breaks, territory and win rates; retune RP and affected Shaman kits after selecting combat rules. No creature stat changes or removal of armor are approved yet.
+
+### Additional playtest questions
+
 - Does armor durability (including full armor resets and one break per hit) make nonlethal combat too costly relative to capturing and recurring VP? Measure hits/activations to first break and kill, AP/VP opportunity cost, and match length before adjusting armor or arrow counts. RP should encourage combat, not mask an otherwise unrewarding core action. Test durability independently of capture pricing and spells; see [Shaman balance notes](docs/SHAMAN_DESIGN.md#durability-versus-territory-opportunity-cost).
 
 - Can swarms overwhelm large creatures by covering too much ground? Is a giant worth 8–10 capacity?
