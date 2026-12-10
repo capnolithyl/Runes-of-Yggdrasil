@@ -1,6 +1,6 @@
 # Creature abilities and armorless combat
 
-> December 9, 2026 · Proposed design experiment, not implemented or finalized. The current numerical armor, damage triangle and sequential counterattack rules in the [GDD](../README.md) remain the baseline until an alternative is tested and approved.
+> December 10, 2026 · Accepted initial v0.4 human-playtest profile, not final balance or implemented gameplay. Armorless simultaneous combat with the assigned abilities below is the new target. Numerical armor and sequential combat remain historical comparison configurations. The [GDD](../README.md) is authoritative for shared rules.
 
 ## Design goals
 
@@ -10,26 +10,26 @@
 - Differentiate creatures through meaningful tactical abilities, not numerous minor stat modifiers. Start with zero or one ability for most creatures and at most two for expensive creatures as a provisional design guideline. No need to assign every available ability to the initial seven-creature roster.
 - Keep the current combat and capture rules independently configurable for controlled playtests. Do not rebalance Shaman powers or RP prices against an unselected combat model.
 
-## Candidate ability pool
+## Ability definitions and remaining candidates
 
 | Ability | Proposed effect | Decisions still open |
 | --- | --- | --- |
-| Armor X | Absorb the first X incoming hits instead of breaking an arrow. The Cave Bear could have Armor 1 and the Jötunn Armor 2. | Whether armor can be restored, interactions with Cleave and multi-target attacks, simultaneous resolution and RP awards. Treat as consumable protection rather than resetting numerical armor. |
-| Reach X | Extend base attack range by X tiles along usable arrows (Reach 1 gives range 2). | Occupied-tile blocking, counterattack range, maximum X and ranged arrow priority. No extended capture or movement. |
-| Whirlwind | Attack all enemies within legal attack reach in one activation; alternative variant also hits allies. | Friendly fire versus enemy-only, target snapshot, AP cost, arrow selection and multiple counters. |
-| Canto X | Move up to X additional tiles after an attack or capture. | Recommended starting candidate: normal AP per step and usable movement arrows required; separate post-action allowance, exact rotation/undo/exhaustion rules TBD. |
-| Jump | Jump over a creature in a straight line onto an empty tile, potentially enabling attacks from behind. | Arrow requirement, AP and movement cost, ally/enemy eligibility and landing restrictions. |
-| Pack Tactics | If the attacking Spirit Wolf has a usable arrow pointing at an allied creature, the attacked enemy cannot counterattack. | Proposed initial interpretation: adjacent ally in a cardinal direction, any allied creature rather than only wolves; exhausted allies qualify. Check at combat initiation. |
-| Retaliation | Candidate earlier design: resolve a legal counterattack before the incoming attack. | Reconsider under simultaneous damage resolution; it would require a distinct preemptive effect to remain meaningful. |
-| Cleave | Break up to two arrows with a successful attack. | Arrow selection order, Armor interaction, excess breaks and cost. |
-| Ambush | Compulsory automatic attack on an enemy entering the ambusher's legal attack range, including Reach; candidate limit once per turn. Baiting with a cheap or armored creature is intentional counterplay. | Reset timing, AP/exhaustion, counters, interrupted movement, visibility and undo remain open. This replaces the earlier counter-suppression concept; Pack Tactics retains that role. |
-| Regeneration | Restore a broken arrow under a defined condition. | Trigger, frequency, targeting and limits TBD. |
+| Armor X | Each incoming non-piercing hit consumes one charge instead of breaking arrows; starts with X. No automatic recharge. | Lifekeeper restores native charges; Runewarden can grant extra charges. Armor absorption generates no RP. |
+| Reach X | Extend attack range by X along usable arrows; occupied tiles stop the ray (first occupied tile is the only possible target). | Same range and blocking rules for return attacks. No extended capture/movement. |
+| Whirlwind | Jötunn initiates one attack for 1 AP against every legal enemy target; snapshot each return attack before applying damage. | Friendly fire off in initial profile; optional friendly-fire variant remains an experiment. Multiple hits against the same creature consume charges/break distinct arrows in deterministic order; no overkill rewards. |
+| Canto X | Move up to X additional tiles after an attack or capture. | Unassigned/deferred; normal AP and usable arrows proposed, exact post-action allowance, rotation and undo TBD. |
+| Jump | Raven moves over exactly one occupied tile (ally or enemy) in a straight line along a usable arrow to an empty landing tile. Costs 1 AP and one movement step. | Cannot land off-board or on a creature; test Ambush at landing. |
+| Pack Tactics | Spirit Wolf initiating an attack with a usable arrow pointing toward any adjacent friendly creature suppresses the target's counter. | Exhausted allies qualify; no wolf-only requirement; evaluate at exchange start. |
+| Retaliation | Earlier candidate: counter before the incoming attack. | Unassigned/deferred; reconsider under simultaneous damage. |
+| Cleave | Break up to two arrows per successful unblocked hit. | Used by Bloodcaller spells, not a native roster ability. Armor absorbs entire hit unless bypassed; select distinct intact arrows. |
+| Ambush | Draugr compulsorily attacks an enemy that moves from outside to inside its legal attack range; once per enemy turn, including Reach. Legal target can counter simultaneously. | Free automatic reaction, no RP in reference test. Does not require a ready creature; does not change its voluntary exhaustion. Reset at turn start; baiting is intentional. Interrupted path revalidate after each step. Movement into range triggers; summon/rotation-only entry not in reference test. |
+| Regeneration | Restore a broken arrow under a defined condition. | Unassigned/deferred; trigger, frequency and limits TBD. |
 
 A friendly-fire Whirlwind can intentionally sacrifice an exhausted or damaged ally, free capacity and allow a replacement to be summoned under the normal AP/ownership/exhaustion rules. It must not generate RP for damaging or killing allies. Preserve ordinary friendly dismissal; Whirlwind's tactical benefit is combining sacrifice with enemy damage in one attack. Do not finalize friendly fire or make sacrifice a requirement yet.
 
-## Provisional roster illustration
+## Initial playtest roster
 
-These assignments are candidates, not final costs or approved kits. Spirit Wolf Pack Tactics is the newest explicit design direction and supersedes Canto as its initial candidate ability. Canto remains available in the pool; no second wolf ability is assumed.
+These are the assignments accepted for initial human testing; costs and powers remain tunable. Canto remains unassigned. No additional native abilities are assumed.
 
 | Creature | Existing cost | Candidate ability | Role |
 | --- | ---: | --- | --- |
@@ -37,17 +37,17 @@ These assignments are candidates, not final costs or approved kits. Spirit Wolf 
 | Raven | 2 | Jump | Mobile flanker |
 | Forest Sprite | 3 | Reach 1 | Ranged control |
 | Spirit Wolf | 4 | Pack Tactics | Coordinated attacker, ally positioning |
-| Draugr | 5 | Retaliation (reconsider) | Defensive fighter |
+| Draugr | 5 | Ambush | Defensive fighter |
 | Cave Bear | 6 | Armor 1 | Frontline brawler |
 | Jötunn | 9 | Armor 2 and Whirlwind | Expensive area-control centerpiece |
 
 The Jötunn occupies 90% of normal capacity and has the same four-arrow layout as the cheaper, faster Cave Bear. Armor 2 and Whirlwind are candidates for making its single activation meaningful, not guarantees of balance. Test cost efficiency, army activation count, recruitment rates, board control and swarm-versus-elite matchups. Keep creature pricing and roles open.
 
-## Combat resolution experiment: simultaneous damage
+## Default combat resolution: simultaneous damage
 
-The existing baseline resolves the initiating hit, applies any arrow break or kill, then checks whether the defender survives with a usable return arrow. This can deny the defender a counter solely because the attacker acts first. The proposed alternative, inspired by simultaneous combat damage in Magic: The Gathering, is to decide attack and legal counterattack before applying either result.
+The existing baseline resolves the initiating hit, applies any arrow break or kill, then checks whether the defender survives with a usable return arrow. This can deny the defender a counter solely because the attacker acts first. The v0.4 playtest default, inspired by simultaneous combat damage in Magic: The Gathering, decides attack and legal counterattack before applying either result.
 
-Proposed transaction:
+Playtest transaction:
 
 1. Validate and commit the initiating attack under the current AP, arrow and range rules. Snapshot participating creatures, usable arrows, positions and relevant ability states.
 2. Determine whether the defender can counterattack from that snapshot, including the return arrow and any range requirement, regardless of exhaustion. Pack Tactics can suppress this otherwise legal counter. A defender without a legal return direction still does not counter.
@@ -99,3 +99,9 @@ December 9, 2026: 6,750 completed independent heuristic matches (five configurat
 | Both + recruitment sensitivity | 79 | 75 | 95 | 19.11 | 9.09 |
 
 In the aggressive mirror, both abilities without recruitment bonuses absorbed 90 hits and prevented 80 legal counters across 150 matches. Jötunn was never recruited in the first four configurations. With recruitment bonuses, 35 Jötnar appeared in the aggressive mirror and 27 in each of the balanced and territorial mirrors. This is a heuristic sensitivity, not evidence that the Jötunn is balanced; other creatures still lack abilities and the heuristic does not plan formations or assess long-term defensive value. The bonus scenario shifts aggressive first-player wins to 95/150 and reduces combat substantially. Aggressive AI continues to struggle against territory-oriented AI. Keep 4v6 as the working standard, not final balance. Next candidates: Reach, Jump and Whirlwind, separately before combining. No gameplay implementation or stat approval.
+
+## Full roster playtest and implementation notes (December 10)
+
+The complete seven-creature roster above was tested across 5,000 heuristic matches including ability ablations, forced heavy openings and recruitment sensitivity; 900 earlier control matches reproduced exactly. All completed. Jump used 425 times per 100 aggressive mirrors when enabled separately, Reach 30 ranged attacks, Ambush 38 triggers; Whirlwind had no voluntary Jötunn recruitment under the unchanged heuristic. Forced Jötunn openings yielded 908 Whirlwind attacks, 1,058 targets and 150 multi-target attacks across 100 aggressive matches. Both sides forced to open Jötunn favored P2 in those aggressive trials, not proof of creature strength. With all abilities and ability-aware recruitment, mirror P1 wins were 50/100 territorial, 43/100 balanced and 56/100 aggressive. Recruitment bonuses are heuristic only. The full Shaman experiment then used the same roster; see [Shaman designs](SHAMAN_DESIGN.md).
+
+Keep fog of war optional and off for the reference tests. Canto, native Cleave, Retaliation, Regeneration and friendly-fire Whirlwind are not in the initial tested roster. Mutual elimination, interrupted provisional activation/undo after a reaction, human multi-target selection and status/ability modifier edge cases need explicit tests. For initial human play, treat an Ambush-resolved movement step as committed (proposed safeguard against undoing damage); revalidate further movement after arrow loss. Record any implementation choices that differ from the simulator rather than silently changing the rules. No final balance or Spark implementation implied.
