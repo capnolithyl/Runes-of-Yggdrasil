@@ -2,16 +2,16 @@
 
 **A Norse-inspired turn-based tactics game about summoning creatures, breaking runic arrows, and capturing territory.**
 
-> **Game design reference · v0.3 · December 8, 2026**  
+> **Game design reference · v0.3 baseline + December 9, 2026 Shaman/RP design**  
 > This document describes the agreed gameplay and identifies provisional prototype rules and unresolved decisions. It is intended to be the gameplay source of truth for future development. Newer rules here override older brainstorming notes.
 
 **Technical implementation:** [Unity 6 / URP development plan](docs/UNITY_TECH_STACK.md). This document is the source of truth for gameplay rules; the technical plan defines the traditional Unity engine, asset workflow, architecture, AI-assisted development, and mobile roadmap. The Unity Spark prototype follows the gameplay rules in this README and the platform-specific architecture in §18; older technical notes do not override these rules.
 
 ## 1. The core concept
 
-Two rival **Summoners** conjure mythological creatures onto a grid battlefield. Every creature has **directional arrows** that simultaneously determine its **movement**, **attack directions**, **territory-capture reach**, and **survival**. Combat first wears down **armor**; when armor reaches zero, one arrow breaks and armor resets. Losing an arrow permanently reduces a creature's capabilities until a spell or ability explicitly restores it. Losing the final arrow kills the creature.
+Two rival **Shamans** conjure mythological creatures onto a grid battlefield. Every creature has **directional arrows** that simultaneously determine its **movement**, **attack directions**, **territory-capture reach**, and **survival**. Combat first wears down **armor**; when armor reaches zero, one arrow breaks and armor resets. Losing an arrow permanently reduces a creature's capabilities until a spell or ability explicitly restores it. Losing the final arrow kills the creature.
 
-Players spend a fixed **action-point (AP)** budget on summoning, movement, rotation, attacks, capture, and eventually spells. Each Summoner has limited total **creature capacity**, creating a choice between numerous smaller units and a few powerful ones. The primary win condition is **cumulative points from owned tiles**. Total elimination is an additional immediate defeat condition: a player has neither living creatures nor an empty owned tile on which to summon. Losing an army alone is not defeat.
+Players spend a fixed **action-point (AP)** budget on summoning, movement, rotation, attacks and capture. The planned Shaman system adds **Rune Points (RP)**, earned through offensive combat and spent on spells instead of AP. Each Shaman has limited total **creature capacity**, creating a choice between numerous smaller units and a few powerful ones. The primary win condition is **cumulative points from owned tiles**. Total elimination is an additional immediate defeat condition: a player has neither living creatures nor an empty owned tile on which to summon. Losing an army alone is not defeat.
 
 **Design priorities:** clear and predictable rules; meaningful movement and facing; damage visibly changing units; deliberate Attack/Capture/Wait decisions, creature activation and positional blockades; and no runaway economy from early territorial control. There are no hidden hit rolls or conventional attack/defense stat comparisons.
 
@@ -24,9 +24,9 @@ Players spend a fixed **action-point (AP)** budget on summoning, movement, rotat
 
 ## 2. Theme and creature identities
 
-The setting is Norse-inspired mythic fantasy. Summoners channel the runes of Yggdrasil to call forest spirits, spectral animals, draugr, trolls, giants, and legendary beasts. It is **not** a historical Viking simulation.
+The setting is Norse-inspired mythic fantasy. Shamans channel the runes of Yggdrasil to call forest spirits, spectral animals, draugr, trolls, giants, and legendary beasts. It is **not** a historical Viking simulation.
 
-The aesthetic features carved wood and stone, glowing runes, ritual circles, forests, frost, auroras, and mystic light. Units should have instantly legible arrow positions, clear damage states, and recognizable silhouettes. A destroyed arrow should visibly shatter or go dark. Captured tiles should change color or acquire the controlling Summoner's rune effect. Decorative detail must never obscure the tactical board.
+The aesthetic features carved wood and stone, glowing runes, ritual circles, forests, frost, auroras, and mystic light. Units should have instantly legible arrow positions, clear damage states, and recognizable silhouettes. A destroyed arrow should visibly shatter or go dark. Captured tiles should change color or acquire the controlling Shaman's rune effect. Decorative detail must never obscure the tactical board.
 
 Creature cost bands are **agreed conceptually**, while individual creature stats/abilities remain provisional or open:
 
@@ -50,11 +50,11 @@ These are editable test values proposed during the Spark design review, not fina
 | Cave Bear | 6 | Controller | 5 | F, R, B, L | 2 |
 | Jötunn | 9 | Controller | 8 | F, R, B, L | 1 |
 
-Placeholder Summoners: **Seer of Ash, Frost Jarl, Raven Völva**. All share the same creature pool and have no unique mechanical bonuses or spells in the initial prototype. Their names and visual identities are provisional.
+The implemented baseline uses cosmetic placeholder Shamans (**Seer of Ash, Frost Jarl, Raven Völva**). The next design iteration proposes eight title-based Shaman archetypes, each with a minor spell, a major spell and an optional passive, sharing the same creature pool. See [Shaman design drafts](docs/SHAMAN_DESIGN.md). These are not implemented or balanced yet.
 
 ## 3. Game modes and starting a match
 
-**First prototype:** single-player skirmish. The player selects a Summoner; the opponent is a **randomly selected Summoner controlled by AI**. Both use the same core rules. A local two-player hot-seat mode is required for development and rules testing before AI integration. Start with a simple selectable roster; unique Summoner bonuses, deckbuilding, card drawing, and elaborate factions are **not decided**.
+**First prototype:** single-player skirmish. The player selects a Shaman; the opponent is a **randomly selected Shaman controlled by AI**. Both use the same core rules. A local two-player hot-seat mode is required for development and rules testing before AI integration. The baseline uses a simple selectable roster; the planned Shaman powers are specified in §12 and the linked design drafts. Deckbuilding, card drawing and elaborate factions remain **not decided**.
 
 **Long-term vision:** asynchronous browser multiplayer with optional live games, player profiles, replays, and rankings. The first skirmish does not require accounts or a server.
 
@@ -64,7 +64,7 @@ A match begins on a grid battlefield with opposite starting sides. Most tiles ar
 
 Each tile has exactly one ownership state: **neutral, Player A, or Player B**. A tile's owner is independent of the creature currently standing there. Standing on a tile does **not** automatically capture it.
 
-**Summoners are off-board.** They may eventually be represented visually behind their respective sides, but are not creatures, do not occupy tiles or consume capacity, and cannot be moved, targeted or attacked as board units.
+**Shamans are off-board.** They may eventually be represented visually behind their respective sides, but are not creatures, do not occupy tiles or consume capacity, and cannot be moved, targeted or attacked as board units.
 
 **Perspective:** In single-player, the human's starting side is always at the bottom of the screen. In hot-seat, rotate the camera 180° when the active player changes so their starting side is at the bottom. Future multiplayer should offer the same relative perspective to both players. Camera changes never rotate the logical board or alter creature state.
 
@@ -72,7 +72,7 @@ Each tile has exactly one ownership state: **neutral, Player A, or Player B**. A
 
 ### Creature capacity
 
-**Agreed:** Each Summoner has **10 total capacity** for active summoned creatures, not a fixed five-creature limit. Every unit consumes capacity according to its cost.
+**Agreed:** Each Shaman has **10 total capacity** for active summoned creatures, not a fixed five-creature limit. Every unit consumes capacity according to its cost.
 
 Valid examples: five 2-cost sprites; a 7-cost creature plus a 3-cost creature; or one 10-cost giant.
 
@@ -91,11 +91,11 @@ Valid examples: five 2-cost sprites; a 7-cost creature plus a 3-cost creature; o
 | Capture tiles | 1 |
 | Wait (commit activation) | 0 |
 | Dismiss eligible creature | 0 |
-| Cast spell / activate ability | Listed cost, not yet finalized |
+| Cast Shaman spell (planned) | 0 AP; consumes RP instead (§12) |
 
 **Prototype default:** AP refreshes to 10 at the start of each player's turn, unused AP does not carry over, and a player may end their turn early. Multiple different creatures may act in one turn, but each activation must finish or be fully undone before starting another (§6).
 
-Capacity governs **how much army is deployed**; AP governs **what happens this turn**. Territory is for **scoring and summoning locations**, not extra AP.
+Capacity governs **how much army is deployed**; AP governs **what happens this turn**; planned RP governs **when magic can be cast**. Territory is for **scoring and summoning locations**, not extra AP or RP.
 
 ## 5. Arrows, movement, and rotation
 
@@ -139,17 +139,17 @@ Movement and rotation can happen before a creature attacks or captures. They do 
 - An exhausted creature can **still defend and counterattack normally** when attacked.
 - **Prototype default:** Automatic counterattacks do not consume AP or change a creature's voluntary exhaustion state.
 
-**Extensibility:** Exhaustion and remaining movement allowance are independently mutable creature state, not a permanent once-per-turn flag. A future spell or ability may clear exhaustion, restore movement, or both; a refreshed creature may activate again if otherwise legal and AP permits. Do not implement these effects yet. Summoner spells are separate actions; their detailed activation interaction is not finalized.
+**Extensibility:** Exhaustion and remaining movement allowance are independently mutable creature state, not a permanent once-per-turn flag. A future spell or ability may clear exhaustion, restore movement, or both; a refreshed creature may activate again if otherwise legal and AP permits. Do not implement unspecified refresh effects. Shaman spells are separate committed actions, with timing defined in §12.
 
-Example: A wolf moves twice (2 AP, two movement steps), rotates (1 AP), and captures (1 AP). It is exhausted, even though its Summoner has 6 AP left. Before Capture, the player could undo those moves and rotations. After Capture, the player can only activate another eligible creature unless a future explicit effect refreshes the wolf.
+Example: A wolf moves twice (2 AP, two movement steps), rotates (1 AP), and captures (1 AP). It is exhausted, even though its Shaman has 6 AP left. Before Capture, the player could undo those moves and rotations. After Capture, the player can only activate another eligible creature unless a future explicit effect refreshes the wolf.
 
 ## 7. Summoning onto owned territory
 
-**Agreed, latest rule:** A creature may only be summoned onto an **empty tile currently owned by its Summoner**. The Summoner must have enough unused capacity and AP. Pay AP equal to the creature's capacity cost; the unit occupies the tile and starts exhausted. It spawns facing the opposing Summoner's starting side (not toward a nearby enemy), with its predefined body-relative arrow set intact. The player does not choose a different initial facing for free; subsequent rotation costs AP. Both players see a default F/R creature as forward/right from their own perspective.
+**Agreed, latest rule:** A creature may only be summoned onto an **empty tile currently owned by its Shaman**. The Shaman must have enough unused capacity and AP. Pay AP equal to the creature's capacity cost; the unit occupies the tile and starts exhausted. It spawns facing the opposing Shaman's starting side (not toward a nearby enemy), with its predefined body-relative arrow set intact. The player does not choose a different initial facing for free; subsequent rotation costs AP. Both players see a default F/R creature as forward/right from their own perspective.
 
 **Unrestricted forward summoning is intentional:** Any empty owned tile is valid, **even deep in enemy territory or beside an enemy creature**. There is no proximity restriction, no fixed home deployment zone once the game begins, and no requirement for a contiguous path of owned tiles.
 
-Example: A small sprite captures an isolated tile near the enemy side. On a later turn, the Summoner could summon an 8-cost giant there if the tile remains owned and empty, and 8 AP and 8 capacity are available.
+Example: A small sprite captures an isolated tile near the enemy side. On a later turn, the Shaman could summon an 8-cost giant there if the tile remains owned and empty, and 8 AP and 8 capacity are available.
 
 **Not a rule:** Requiring newly captured tiles to be adjacent to already-owned tiles was considered, but **do not add it yet**. Same for restrictions on summoning close to enemies. Test unrestricted play first.
 
@@ -169,7 +169,7 @@ Three situations:
 
 An exhausted defender may still counterattack. Attacks never automatically capture territory, make the attacker advance, or convert ownership of an enemy creature.
 
-**Prototype combat order:** (1) validate adjacent target, ownership, arrow, AP, and exhaustion; (2) spend 1 AP and exhaust attacker; (3) calculate and apply attack damage; (4) if defender survives and has a return arrow, resolve exactly one automatic counterattack; (5) finish the complete committed action and check elimination. If Controller selection is needed, pause resolution until the appropriate owner submits a legal choice. The active player cannot perform another action while combat is unresolved. No reactive spells or quick effects during an opponent's turn are planned for the prototype.
+**Prototype combat order:** (1) validate adjacent target, ownership, arrow, AP, and exhaustion; (2) spend 1 AP and exhaust attacker; (3) calculate and apply attack damage; (4) if defender survives and has a return arrow, resolve exactly one automatic counterattack; (5) finish the complete committed action and check elimination. If Controller selection is needed, pause resolution until the appropriate owner submits a legal choice. The active player cannot perform another action while combat is unresolved. No reactive spells or quick effects during an opponent's turn are planned. The planned Reach and Stun keywords explicitly modify attack/counterattack legality only when their effects apply (§12).
 
 ## 9. Armor and arrow destruction
 
@@ -228,7 +228,7 @@ Advantage never guarantees an instant kill. A weaker style can still damage and 
 
 **Agreed, latest revision; this supersedes earlier passive influence drafts.**
 
-A non-exhausted creature may finish its activation by spending **1 AP** to perform **Capture**. It then attempts to claim **every adjacent tile toward which it has an intact arrow, simultaneously**. Each eligible tile becomes owned by its Summoner, whether previously neutral or enemy-owned. The creature is then **exhausted**.
+A non-exhausted creature may finish its activation by spending **1 AP** to perform **Capture**. It then attempts to claim **every adjacent tile toward which it has an intact arrow, simultaneously**. Each eligible tile becomes owned by its Shaman, whether previously neutral or enemy-owned. The creature is then **exhausted**.
 
 **A tile occupied by an enemy creature cannot be captured.** The enemy must move away or be defeated before the tile can be captured in a **later Capture action**. Enemy occupation blocks **that tile only**, not all other directions of the capturing creature.
 
@@ -247,21 +247,45 @@ A non-exhausted creature may finish its activation by spending **1 AP** to perfo
 
 **Agreed:** Once a tile is captured, it stays owned until an opponent actively recaptures it. A creature moving, rotating, dying, or losing an arrow **does not** retroactively unclaim previous captures. Merely occupying an opponent-owned tile does not change its owner. **There is no passive per-frame influence recomputation, ongoing aura contest, or automatic territory flip.**
 
-An owned tile can immediately become a legal summoning location if empty and the Summoner can pay its costs. Unrestricted, disconnected forward summoning is currently allowed.
+An owned tile can immediately become a legal summoning location if empty and the Shaman can pay its costs. Unrestricted, disconnected forward summoning is currently allowed.
 
-## 12. Spells and abilities
+## 12. Shamans, Rune Points and spells
 
-Spells are part of the intended game and consume AP, but exact cards and costs are **not finalized**. Possible effects include:
+**Agreed design direction (December 9, 2026); implementation pending.** Preserve the v0.3 playable baseline for comparisons. Territory wins the game; combat earns the power to change the game. Spells must be desirable enough to motivate fighting and reward or enable further engagements, not replace combat or accelerate passive expansion.
 
-- Restore a destroyed arrow to a living unit.
-- Shield a specific arrow from destruction.
-- Deal armor damage.
-- Rotate or reposition allies or enemies.
-- Push, pull, or temporarily disable a directional ability.
-- Disrupt territory or unit capture abilities.
-- Clear a creature's exhaustion and/or restore its remaining movement allowance, enabling additional activation when otherwise legal.
+Each Shaman has a **minor spell**, a **major spell**, and an optional **passive**. Both spells draw on one RP pool; costs are individually authored per Shaman. Shaman identities use Norse-inspired titles, not personal names. No capture-specialist (Sami-style) Shaman is planned. The eight provisional kits and terminology are in [SHAMAN_DESIGN.md](docs/SHAMAN_DESIGN.md); do not treat unresolved effects, names, targets or numbers as approved final balance.
 
-Abilities should modify existing mechanics rather than add a large parallel system of stats. There is **no automatic healing**. A small fixed spell set can be added after the basic combat/capture loop works. Reactive/quick effects and emergency spells to prevent elimination are not part of the baseline design.
+### Rune Point economy
+
+- Start at 0 RP. Each Shaman's current major spell cost is their RP cap. Excess RP is discarded, not carried above the cap.
+- Award RP immediately when a committed combat resolution finishes; the RP can be used later in the same turn. RP persists between turns. Do not bank rewards until end turn or remove RP already earned when casting.
+- Reward actual armor damage, arrow breaks and kills from initiated attacks. Weight by target creature's base summoning/capacity cost to discourage farming cheap creatures. No reward for discarded overkill, receiving damage, being killed, dismissal, territory, passive income or spell effects themselves.
+- Implement a configurable counterattack RP multiplier from the start, including 0 (disabled). Initial test default: 0; a lower-than-offensive positive value may be tested. Counterattacks earn only for damage, breaks and kills actually inflicted, never for receiving damage.
+- Provisional additive reward formula for tuning: target base cost × (damage coefficient × actual armor damage + break coefficient × arrows broken + kill coefficient × kills). The previous experiment suggested 0.10 / 0.50 / 1.00; these are test candidates, not final. Apply the counterattack multiplier only to counterattack rewards. Respect each Shaman's cap and RP lockout.
+- Support fractional RP and fractional spell costs. Use deterministic numeric representation and rounding; exact precision is an implementation choice to document and test.
+
+### Spellcasting and RP lockout
+
+- Cast at any point during one's own turn, including just before End Turn, provided there is no uncommitted movement/rotation or unresolved combat/choice. One spell total per own turn, minor **or** major. No reactive/off-turn casts.
+- Minor spell: require sufficient RP, subtract its current cost, retain the remainder. Example: 5 RP minus a 3 RP minor spell leaves 2 RP.
+- Major spell: require a full RP meter, consume the entire pool. Its current price and cap are identical.
+- A valid cast is committed, costs RP rather than AP, and cannot be undone. Invalid or cancelled targeting does not spend RP, increment fatigue or trigger lockout.
+- On casting, lock all further RP generation for that Shaman through the rest of their turn **and through the opponent's following turn**. Unlock at the start of the caster's next turn; previously earned RP is retained. The opponent's own RP generation is unaffected by this lockout.
+- Temporary effects normally expire at the end of the opponent's following turn; explicitly specified offensive-only effects may end at the caster's turn end. Healing and arrow restoration persist. No emergency spells after elimination.
+
+### Rune Fatigue
+
+Implement configurable cumulative spell-cost escalation from the start. A rate of 0 must disable escalation without disabling spellcasting. Both minor and major casts increase a shared per-Shaman cast count, and both future spell costs and the RP cap increase together. Preserve fractional prices and the RP remaining after a minor cast; increasing the cap never grants free RP.
+
+Prototype formula to test (not final): current cost = base cost × (1 + cast count × fatigue rate). Pay the pre-cast cost, then increment the count and recalculate both prices and the cap. For example, a 3 RP minor costs 3.6 after one cast with a 20% rate. The exact rate is TBD; 0 is a valid baseline setting. Expose fatigue rate, counterattack multiplier and reward coefficients in development Tweaks/match configuration; potential custom-game settings later. Record settings in match/replay data. Keep base minor price positive and below base major price.
+
+### Effects and vocabulary
+
+Heal means recover armor (up to maximum); Restore means recover a destroyed original arrow. Neither implies automatic recovery. Disabled arrows are intact for survival but cannot grant movement, attack, counterattack or capture in their direction; destroyed arrows remain missing until restored. Stun disables all arrows and rotation while active, not their existence or susceptibility to damage. Reach increases attack range, not movement/capture range. Range/path rules and detailed spell targeting remain open (see drafts). Refresh means clear exhaustion; movement allowance restoration is a separate effect. Shield protects against a specified damaging effect. Effects should modify existing mechanics rather than add parallel combat stats.
+
+### Design experiments and sequencing
+
+The capture-per-tile experiment (1 AP per eligible ownership change, all-or-nothing) and relative Tactician arrow priority (facing damage source first, then clockwise) remain separate proposed changes, not replacements for the current baseline rules. Benchmark capture cost first, then independently test RP, powers and Tactician priority, including combinations. Compare first/second-player balance, combat vs capture frequency, RP earned/wasted/spent, casts and timing, VP margin, and creature diversity. See the [design experiment board](https://trello.com/b/On9TcoRz/runes-of-yggdrasil).
 
 ## 13. Scoring and victory
 
@@ -328,16 +352,16 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 | Excess damage beyond an armor break | **Prototype default** | Max one arrow per hit; discard overflow. |
 | Counterattack timing | **Prototype default** | Defender only counters after surviving attack and still pointing back. |
 | Unit cards, hands, deck draw, roster replenishment | **Open** | Start with a selectable pool. |
-| Unique Summoner passives and faction rules | **Open** | Do not assume mechanical differences yet. |
+| Unique Shaman passives and faction rules | **Design agreed / kits provisional** | Two spells and optional passive; shared roster. See §12 and Shaman drafts. |
 | Map size, starting territories, first-player balance | **Prototype default** | 7×7; three middle back-row tiles per player; no initial creatures; random first player without compensation. Balance remains subject to testing. |
 | Exact unit list, armor/capacity/arrows, movement range | **Prototype default/open** | Seven provisional test creatures in §2; final stats and unique abilities remain open. |
-| Spells, shields, buffs, targeting, ability AP costs | **Open** | Build only explicitly specified effects. |
+| Spells, shields, buffs, targeting | **Design agreed / details open** | RP rather than AP; one cast per turn; lockout and configurable fatigue/counterattack RP (§12). Individual kit details remain provisional. |
 | Match length, score ties, stalemates | **Agreed/prototype default** | Individual turn-end scoring; round-end victory check; configurable threshold (100 default), optional round limit, highest score wins and exact ties draw; no separate stalemate detector. |
 | Total elimination | **Agreed** | No living creatures and no empty owned summoning tile after a complete committed action. Simultaneous elimination of both players remains open. |
 | Interleaving unit movement | **Replaced** | One activation at a time; Attack/Capture/Wait commits and exhausts. |
 | Reactive spells / quick effects | **Deferred / not baseline** | No interruptions or rescue effects; future refresh spells may modify exhaustion and movement. |
 | Multiple AI difficulty levels | **Deferred** | One non-cheating configurable heuristic opponent initially. |
-| Tactician directional priority and perspective | **Prototype default / test** | Retain current world-facing N/E/S/W priority from §10; assess whether side-dependent results warrant a later design change. |
+| Tactician directional priority and perspective | **Prototype default / experiment** | Current N/E/S/W baseline; test relative facing-source-first clockwise priority separately (§12). |
 | Multi-tile giants, terrain, special tiles | **Deferred** | Keep the initial board simple. |
 
 ### Questions for playtesting
@@ -355,7 +379,7 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 ## 17. Prototype acceptance checklist
 
 - [ ] Start a 7×7 match with three mirrored middle back-row owned tiles per side, no creatures, zero scores and random first player (test override available).
-- [ ] Select a cosmetic Summoner, use a random AI-controlled opponent when AI exists, and support hot-seat testing.
+- [ ] Select a cosmetic Shaman, use a random AI-controlled opponent when AI exists, and support hot-seat testing.
 - [ ] Summon only on an empty owned tile with sufficient AP and free capacity, including isolated owned tiles beside enemies; allow duplicates.
 - [ ] New summons face the enemy starting side with the correct default body-relative arrows and begin exhausted.
 - [ ] Human camera shows own side at bottom; hot-seat flips view without changing game state.
@@ -379,13 +403,22 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 - [ ] Contextual UI only offers relevant legal actions; human and AI commands are validated by the same rules engine.
 - [ ] Same initial configuration, seed and recorded commands reproduce the same gameplay results under the same rules/data version.
 
+### Planned Shaman/RP acceptance checks (not implemented)
+
+- [ ] Immediate capped RP from actual initiated damage, breaks and kills; configurable counterattack multiplier including zero; no RP for receiving damage or discarded overkill.
+- [ ] Minor retains remainder, major drains full meter, fractional costs, insufficient RP and invalid/cancelled casts have no side effects.
+- [ ] Same-turn earn-and-cast works; one cast per turn, no casts during pending activation or combat; lockout through enemy turn, unlock next own turn.
+- [ ] Both casts increase shared Rune Fatigue count; rate 0 leaves costs unchanged; cap tracks major cost without refilling; test fractional values and reproducibility.
+- [ ] HUD shows RP balance, cap, both current prices, availability and lockout; forecast does not mutate state. AI uses identical legal spell commands; preserve match settings and events in replay.
+- [ ] Implement only explicitly approved kit effects; verify disabled vs destroyed arrows, Stun/Reach, expiry, elimination, and passive/temporary modifiers once their details are approved.
+
 ## 18. Unity Spark prototype implementation
 
 The December 2026 Spark design review approved the following architecture in principle. These are implementation guidelines for the prototype, not extra gameplay mechanics.
 
 - A single authoritative **MatchRules** engine owns legal-action validation and resolution. Human, hot-seat and computer-controlled players submit the same commands.
 - Keep logical match state (board, ownership, creature IDs, body-relative arrows, orientation, armor, capacity, AP, movement allowance, exhaustion, current player, round, score and pending combat/activation) independent of 3D objects and UI.
-- Keep creature definitions and match settings data-driven. Separate presentation, input, AI evaluation and gameplay rules. Represent provisional activation/undo and pending Controller decisions explicitly.
+- Keep creature and Shaman definitions, spell costs/effects and match settings data-driven. Planned state includes RP, shared cast count, spell/RP lockout, status expiry and independent intact/disabled arrows; spell commands use the same deterministic MatchRules validation as other actions. Separate presentation, input, AI evaluation and gameplay rules. Represent provisional activation/undo and pending Controller decisions explicitly.
 - Use seeded gameplay randomness, a new randomly generated seed per match, and a manual seed override for testing. Log initial configuration, seed, rules/data version, committed commands and required choices, and gameplay events for debugging and replay. Preserve deterministic ordering; cosmetic randomness is separate. Replay can be reconstructed from the initial state and command history with the same rules version; a full replay UI is deferred.
 - Provide automated rules tests, deterministic scenarios and manual hot-seat playtests. Verify platform scripting capabilities through small practical probes; do not assume traditional Unity C# APIs are available in Spark.
 - Keep visuals minimal until the complete gameplay loop is tested. No expensive custom art or unnecessary animation in the rules-first prototype.
@@ -408,6 +441,6 @@ Each phase should preserve previously tested behavior and report assumptions or 
 
 ### Source-of-truth note
 
-**This README reflects the newest agreed design.** Never silently substitute previously discussed passive influence, enemy-monster conversion, automatic arrow recovery, unrestricted spawning on neutral tiles, or territory-generated AP. The December 8, 2026 Spark questionnaire decisions supersede conflicting v0.1 rules, notably unrestricted interleaving of creature actions and the absence of a total elimination condition. The later December 8 v0.3 decision replaces v0.2 simultaneous round-end scoring with individual turn-end scoring and round-end victory evaluation. When an item is marked *open*, log a design decision before building it as a permanent rule.
+**This README reflects the newest agreed design.** Never silently substitute previously discussed passive influence, enemy-monster conversion, automatic arrow recovery, unrestricted spawning on neutral tiles, or territory-generated AP. The December 8, 2026 Spark questionnaire decisions supersede conflicting v0.1 rules, notably unrestricted interleaving of creature actions and the absence of a total elimination condition. The later December 8 v0.3 decision replaces v0.2 simultaneous round-end scoring with individual turn-end scoring and round-end victory evaluation. The December 9 Shaman/RP design supersedes earlier AP-funded spell concepts, but does not claim that RP, fatigue, spells or the separate capture/Tactician experiments are implemented. When an item is marked *open*, log a design decision before building it as a permanent rule.
 
 **Every arrow matters. Every tile matters.**
