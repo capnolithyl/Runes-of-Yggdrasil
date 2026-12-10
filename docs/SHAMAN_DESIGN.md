@@ -9,6 +9,25 @@
 - Spells should be sufficiently strong to motivate fighting, reward fighting and enable more fighting. Prefer manipulating existing mechanics to direct spell damage or extra resource systems. No Sami-style capture specialist; do not promote territory rushing.
 - Temporary effects normally end at the end of the opponent's following turn. Explicit exceptions for offensive-only/current-turn effects; healing and restoration persist. No reactive casting.
 
+## Provisional base spell prices
+
+December 9, 2026: initial playtest candidates, not final balance. These are base RP costs before Rune Fatigue. The base major price is also the initial RP cap; current prices and cap follow the GDD fatigue formula.
+
+| Shaman | Minor (RP) | Major (RP) |
+| --- | ---: | ---: |
+| The Lifekeeper | 2 | 8 |
+| The Bloodcaller | 4 | 12 |
+| The Stormweaver | 3 | 8 |
+| The Fatebinder | 3 | 7 |
+| The Farseer | 3 | 10 |
+| The Unbound | 4 | 10 |
+| The Gilded Jarl | 3 | 8 |
+| The Runewarden | 3 | 9 |
+
+Test these with the provisional additive RP coefficients 0.10 per actual armor damage, 0.50 per arrow break, and 1.00 per kill, each multiplied by the target's base cost. Start comparisons with counterattack multiplier 0 and Rune Fatigue 0; include a separate fatigue-rate 0.20 trial. Both remain configurable. The prices are hypotheses pending reproducible rules-engine benchmarks, not empirically established balance.
+
+For an undamaged target defeated entirely through initiated attacks, uncapped gross RP is base cost × (0.10 × max armor × original arrow count + 0.50 × original arrow count + 1.00). Examples: Wisp 1.7 RP, Raven 4.8, Forest Sprite 7.8, Spirit Wolf 14.8, Draugr 20, Cave Bear 30, Jötunn 55.8. Actual awards depend on damage inflicted by the attacker, current cap, spell lockout and any modifiers. This illustrates why expensive durable targets may generate disproportionately large rewards.
+
 ## Eight draft kits
 
 ### The Lifekeeper — restoration and attrition
@@ -100,6 +119,10 @@ Grit-inspired; engage safely from range.
 
 ## Open decisions before kit implementation
 
-Finalize each passive, base minor/major price, target/area, effect magnitude, duration, modifier order, stacking, rounding, and edge cases before implementing that kit. Do not treat an example number or candidate mechanic as a final rule. Keep title-based visual identities provisional. No capture-specialist kit.
+Validate or tune the provisional base minor/major prices; finalize each passive, target/area, effect magnitude, duration, modifier order, stacking, rounding, and edge cases before implementing that kit. Do not treat an example number or candidate mechanic as a final rule. Keep title-based visual identities provisional. No capture-specialist kit.
 
 Test baseline RP acquisition under the capture-per-tile experiment separately from Shaman passives/spells. Tune RP rates, fatigue and counterattack multiplier independently; benchmark cast frequency and timing, offensive engagement, first/second-player balance, and win rates by kit/roster. Use the same authoritative MatchRules commands for AI and human. Avoid spells producing direct RP, avoid rewarding receiving damage, and retain the lockout through the opponent's turn.
+
+### Durability versus territory opportunity cost
+
+Design concern: an activation spent on a nonlethal attack forfeits the chance to capture tiles and earn recurring VP, even when the attack weakens the enemy. High armor combined with multiple arrows and full armor resets may make fights too slow relative to the 100 VP score race. RP-funded spells are intended to reward combat, but should not be the only reason combat is strategically worthwhile. After isolated capture-cost and RP experiments, measure hits/activations to first break and kill, AP and VP opportunity cost, remaining scoring turns, combat and capture frequency, RP/major access, and win rates. Test creature armor/durability adjustments separately if needed; no stat changes approved yet. Do not treat illustrative match projections as verified benchmark results.
