@@ -38,7 +38,7 @@ Creature cost bands are **agreed conceptually**, while individual creature stats
 
 ### v0.4 playtest roster
 
-These are editable test values proposed during the Spark design review, not final balanced cards. Cost means both capacity and summoning AP. F/R/B/L are body-relative forward/right/back/left directions in the creature's default orientation. Movement is the maximum number of tile steps per turn.
+These are editable v0.4 human-playtest values, not final balanced cards. Base cost means capacity and ordinary summoning AP (Gilded Jarl adds 1 AP). F/R/B/L are body-relative forward/right/back/left directions in the creature's default orientation. Movement is the maximum number of tile steps per turn.
 
 | Creature | Cost | Combat style | Default arrows | Movement | Native ability |
 | --- | ---: | --- | --- | ---: | --- |
@@ -97,7 +97,7 @@ Valid examples: five 2-cost sprites; a 7-cost creature plus a 3-cost creature; o
 
 **Prototype default:** AP refreshes to 10 at the start of each player's turn, unused AP does not carry over, and a player may end their turn early. Multiple different creatures may act in one turn, but each activation must finish or be fully undone before starting another (§6).
 
-Capacity governs **how much army is deployed**; AP governs **what happens this turn**; planned RP governs **when magic can be cast**. Territory is for **scoring and summoning locations**, not extra AP or RP.
+Capacity governs **how much army is deployed**; AP governs **what happens this turn**; RP governs **when magic can be cast**. Territory is for **scoring and summoning locations**, not extra AP or RP.
 
 ## 5. Arrows, movement, and rotation
 
@@ -132,7 +132,7 @@ Movement and rotation can happen before a creature attacks or captures. They do 
 - During an activation, the creature may move and rotate in any order within its remaining movement allowance, intact arrow directions and the player's AP.
 - Movement and rotation are provisional until the player chooses **Attack, Capture or Wait**. Each of these three actions commits the activation and exhausts the creature. Wait costs 0 AP and can be used without moving or rotating.
 - While any provisional movement or rotation remains, the player cannot switch creatures, summon, dismiss, or end the turn.
-- Allow undo of the active creature's provisional moves and rotations in reverse order. Restore the exact previous position, orientation, spent AP and movement allowance. If all provisional actions are undone, the player may deselect and select another creature. Returning to the same location by spending additional movement is not the same as undoing.
+- Allow undo of the active creature's provisional moves and rotations in reverse order. Restore the exact previous position, orientation, spent AP and movement allowance in normal mode. With optional fog of war, movement AP is not refunded; Ambush-resolved movement cannot undo the resolved reaction (initial safeguard). If all provisional actions are undone, the player may deselect and select another creature. Returning to the same location by spending additional movement is not the same as undoing.
 - Once committed, actions cannot be undone. Combat, capture, summoning, dismissal and random outcomes are not reversible; undo cannot reroll randomness.
 - End Turn is blocked until pending movement/rotation is committed or fully undone. A mere selection without pending changes does not block End Turn. Unused, unexhausted creatures need not explicitly Wait before ending a turn.
 - Exhausted creatures cannot take another normal voluntary action that turn, including movement, rotation, attack, capture, Wait or dismissal.
@@ -340,7 +340,7 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 
 Evaluate direct arrow destruction (one arrow per successful attack/counterattack) without numerical armor, using both capture pricing rules and no Shaman powers or creature abilities initially. Preserve the existing armor rules as a reversible baseline. See the independent [Python comparison script](scripts/yggdrasil_armor_sim.py); run from the repository root with `python scripts/yggdrasil_armor_sim.py 60 armor_results.json` (18 scenarios × 60 seeds = 1,080 matches; Python 3.8+, standard library only). This shallow heuristic experiment uses a 20-round safety limit, omits dismissal, retains baseline absolute Tactician arrow priority, and favors cheap recruits; it does not establish actual Spark balance. In the recorded 60-seed runs, no Jötunn was voluntarily recruited in any of the 12 unrestricted scenarios, with or without armor. Heavy-start scenarios force initial heavy recruitment, so are not evidence of voluntary viability.
 
-A 9-cost Jötunn occupies 90% of standard capacity, allowing at most one Wisp alongside it. With armor removed, the 6-cost Cave Bear has identical arrow layout and combat style, higher movement (2 vs 1), and lower cost. Four successful hits from 1-cost Wisps could destroy a full-arrow Jötunn, although actual attack access, movement/AP, arrow choice and counterattacks constrain the exchange. High-cost creatures need a meaningful tactical payoff for lost activation count, summoning tempo and board presence. Do not merely make them unkillable. If armorless combat is adopted, design creature-specific roles/abilities (e.g. Armor absorbing one hit or Reach) and/or revise costs before finalizing the roster. These are concepts, not approved mechanics. Test swarm vs elite compositions, actual AP exchange, voluntary recruitment rates, damage/arrow breaks, territory and win rates; retune RP and affected Shaman kits after selecting combat rules. The v0.4 playtest now adopts armorless combat and assigned abilities; creature costs remain unchanged for initial tests.
+A 9-cost Jötunn occupies 90% of standard capacity, allowing at most one Wisp alongside it. With armor removed, the 6-cost Cave Bear has identical arrow layout and combat style, higher movement (2 vs 1), and lower cost. In the armorless no-ability control, four successful hits from 1-cost Wisps could destroy a full-arrow Jötunn, although actual attack access, movement/AP, arrow choice and counterattacks constrain the exchange. High-cost creatures need a meaningful tactical payoff for lost activation count, summoning tempo and board presence. Do not merely make them unkillable. If armorless combat is adopted, design creature-specific roles/abilities (e.g. Armor absorbing one hit or Reach) and/or revise costs before finalizing the roster. These are concepts, not approved mechanics. Test swarm vs elite compositions, actual AP exchange, voluntary recruitment rates, damage/arrow breaks, territory and win rates; retune RP and affected Shaman kits after selecting combat rules. The v0.4 playtest now adopts armorless combat and assigned abilities; creature costs remain unchanged for initial tests.
 
 ### Creature abilities, simultaneous combat and fog of war
 
@@ -352,9 +352,9 @@ Optional fog of war: own territory/creatures and cardinally adjacent tiles are v
 
 For first-player balance, use 4 vs. 6 wider back-row deployment as the provisional standard, retaining symmetric and other asymmetric starting configurations as controlled comparisons while preserving equal AP and capacity. Avoid assuming that territorial-only balance generalizes to aggressive play.
 
-### Additional playtest questions
+### Additional playtest questions (including historical control comparisons)
 
-- Does armor durability (including full armor resets and one break per hit) make nonlethal combat too costly relative to capturing and recurring VP? Measure hits/activations to first break and kill, AP/VP opportunity cost, and match length before adjusting armor or arrow counts. RP should encourage combat, not mask an otherwise unrewarding core action. Test durability independently of capture pricing and spells; see [Shaman balance notes](docs/SHAMAN_DESIGN.md#durability-versus-territory-opportunity-cost).
+- Does armor durability (including full armor resets and one break per hit) make nonlethal combat too costly relative to capturing and recurring VP? Measure hits/activations to first break and kill, AP/VP opportunity cost, and match length before adjusting armor or arrow counts. RP should encourage combat, not mask an otherwise unrewarding core action. Test durability independently of capture pricing and spells; see [Shaman balance notes](docs/SHAMAN_DESIGN.md#implementation-and-balance-checklist).
 
 - Can swarms overwhelm large creatures by covering too much ground? Is a giant worth 8–10 capacity?
 - Is 1 AP to capture *all* eligible arrow-facing tiles too efficient?
@@ -368,8 +368,8 @@ For first-player balance, use 4 vs. 6 wider back-row deployment as the provision
 
 ## 17. Prototype acceptance checklist
 
-- [ ] Retain the 7×7 baseline with three mirrored middle back-row owned tiles per side; support the provisional 4 vs. 6 wider layout selected by randomized turn order. No creatures, zero scores and equal AP/capacity (test override available).
-- [ ] Select a cosmetic Shaman, use a random AI-controlled opponent when AI exists, and support hot-seat testing.
+- [ ] Retain the 7×7 baseline with three mirrored middle back-row owned tiles per side; support the provisional 4 vs. 6 wider layout selected by randomized turn order. No creatures, zero scores and equal base AP/capacity (Gilded Jarl exception; test override available).
+- [ ] Select one of eight Shaman kits (cosmetic-only historical control), use a random AI-controlled opponent when AI exists, and support hot-seat testing.
 - [ ] Summon only on an empty owned tile with sufficient AP and free capacity, including isolated owned tiles beside enemies; allow duplicates.
 - [ ] New summons face the enemy starting side with the correct default body-relative arrows and begin exhausted.
 - [ ] Human camera shows own side at bottom; hot-seat flips view without changing game state.
@@ -393,7 +393,7 @@ For first-player balance, use 4 vs. 6 wider back-row deployment as the provision
 - [ ] Contextual UI only offers relevant legal actions; human and AI commands are validated by the same rules engine.
 - [ ] Same initial configuration, seed and recorded commands reproduce the same gameplay results under the same rules/data version.
 
-### Planned Shaman/RP acceptance checks (not implemented)
+### v0.4 Shaman/RP acceptance checks (implementation pending)
 
 - [ ] Immediate capped RP from actual initiated enemy breaks and kills (numerical damage only in historical mode); configurable counterattack multiplier including zero; no RP for receiving damage or discarded overkill.
 - [ ] Minor retains remainder, major drains full meter, fractional costs, insufficient RP and invalid/cancelled casts have no side effects.
