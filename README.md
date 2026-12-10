@@ -58,7 +58,7 @@ The implemented baseline uses cosmetic placeholder Shamans (**Seer of Ash, Frost
 
 **Long-term vision:** asynchronous browser multiplayer with optional live games, player profiles, replays, and rankings. The first skirmish does not require accounts or a server.
 
-A match begins on a grid battlefield with opposite starting sides. Most tiles are neutral, but **each player must begin with a small area of already-owned tiles** because creatures can only be summoned on owned tiles. **Prototype default:** each player owns the middle three tiles of their back row, mirrored on the opposite side (six owned tiles, 43 neutral). Both players start with zero creatures and zero victory points. The first player is selected randomly for each match, with no compensation for the second player initially; provide a development override for reproducible tests. Keep the starting layout and balance parameters configurable.
+A match begins on a grid battlefield with opposite starting sides. Most tiles are neutral, but **each player must begin with a small area of already-owned tiles** because creatures can only be summoned on owned tiles. **Prototype default:** each player owns the middle three tiles of their back row, mirrored on the opposite side (six owned tiles, 43 neutral). Both players start with zero creatures and zero victory points. The first player is selected randomly for each match, with no compensation for the second player initially; provide a development override for reproducible tests. Keep the starting layout and balance parameters configurable. **Provisional next-playtest standard (December 9): 4 vs. 6 wider back-row deployment**, assigned by turn order after randomizing the first player. On a 7×7 board, in each player's role-local lower-side coordinate system, P1 owns back-row columns 1–4 and P2 owns columns 0–5 (zero-based); rotate 180° for the opposite side. This leaves 39 neutral tiles. Equal 10 AP and 10 capacity; no scoring handicap. Retain the original 3 vs. 3 baseline for comparison. This is a working design choice, not a claim about the current Spark implementation.
 
 **Prototype map:** 7×7 tiles; 6×6 or 8×8 may be tested later. One creature occupies at most one tile. Special terrain, diagonal tiles, and multi-tile giant units are **deferred**.
 
@@ -312,7 +312,7 @@ Check elimination at the end of each fully resolved committed action, including 
 
 Match creation should support an optional round limit, with no round limit by default. When a configured limit is reached, finish the full round with both individual turn-end scoring steps completed, then end the match with the higher cumulative score winning or equal scores drawing. Do not award extra points at the round boundary. No separate stalemate detector for the prototype.
 
-Randomize the first player each match without compensation. Individual turn-end scoring removes the specific v0.2 advantage of the second player being able to recapture a contested tile before either player scores. Deferring victory evaluation to round end preserves equal completed turn counts for score-based wins. Other turn-order advantages may remain; measure first-player and second-player win rates separately before considering compensation.
+Randomize the first player each match. The implemented 3 vs. 3 baseline has no compensation; the provisional next-playtest standard uses 4 vs. 6 wider deployment (see §3). Individual turn-end scoring removes the specific v0.2 advantage of the second player being able to recapture a contested tile before either player scores. Deferring victory evaluation to round end preserves equal completed turn counts for score-based wins. Other turn-order advantages may remain; measure first-player and second-player win rates separately before considering compensation.
 
 ## 14. A sample turn
 
@@ -353,7 +353,7 @@ Mobile-first controls should support touch without hover or tiny hotspots. Use t
 | Counterattack timing | **Prototype default** | Defender only counters after surviving attack and still pointing back. |
 | Unit cards, hands, deck draw, roster replenishment | **Open** | Start with a selectable pool. |
 | Unique Shaman passives and faction rules | **Design agreed / kits provisional** | Two spells and optional passive; shared roster. See §12 and Shaman drafts. |
-| Map size, starting territories, first-player balance | **Prototype default** | 7×7; three middle back-row tiles per player; no initial creatures; random first player without compensation. Balance remains subject to testing. |
+| Map size, starting territories, first-player balance | **Prototype default** | 7×7; implemented baseline 3 vs. 3; next-playtest standard 4 vs. 6 wider deployment. No initial creatures; random first player. Balance remains subject to testing. |
 | Exact unit list, armor/capacity/arrows, movement range | **Prototype default/open** | Seven provisional test creatures in §2; final stats and unique abilities remain open. |
 | Spells, shields, buffs, targeting | **Design agreed / details open** | RP rather than AP; one cast per turn; lockout and configurable fatigue/counterattack RP (§12). Individual kit details remain provisional. |
 | Match length, score ties, stalemates | **Agreed/prototype default** | Individual turn-end scoring; round-end victory check; configurable threshold (100 default), optional round limit, highest score wins and exact ties draw; no separate stalemate detector. |
@@ -380,7 +380,7 @@ Separately test simultaneous combat resolution: establish attack and counteratta
 
 Optional fog of war is a separate future match-mode experiment: neutral and enemy-owned tiles outside a creature's adjacent visibility are hidden. Exact visibility, hidden-information validation and undo behavior remain open. Keep this disabled during base balance testing.
 
-For first-player balance, compare symmetric starting territory to a fourth starting tile for the second player (especially wider back-row deployment) while preserving equal AP and capacity. Avoid assuming that territorial-only balance generalizes to aggressive play.
+For first-player balance, use 4 vs. 6 wider back-row deployment as the provisional standard, retaining symmetric and other asymmetric starting configurations as controlled comparisons while preserving equal AP and capacity. Avoid assuming that territorial-only balance generalizes to aggressive play.
 
 ### Additional playtest questions
 
@@ -398,7 +398,7 @@ For first-player balance, compare symmetric starting territory to a fourth start
 
 ## 17. Prototype acceptance checklist
 
-- [ ] Start a 7×7 match with three mirrored middle back-row owned tiles per side, no creatures, zero scores and random first player (test override available).
+- [ ] Retain the 7×7 baseline with three mirrored middle back-row owned tiles per side; support the provisional 4 vs. 6 wider layout selected by randomized turn order. No creatures, zero scores and equal AP/capacity (test override available).
 - [ ] Select a cosmetic Shaman, use a random AI-controlled opponent when AI exists, and support hot-seat testing.
 - [ ] Summon only on an empty owned tile with sufficient AP and free capacity, including isolated owned tiles beside enemies; allow duplicates.
 - [ ] New summons face the enemy starting side with the correct default body-relative arrows and begin exhausted.
