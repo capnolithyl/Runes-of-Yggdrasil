@@ -22,7 +22,7 @@
 | Pack Tactics | If the attacking Spirit Wolf has a usable arrow pointing at an allied creature, the attacked enemy cannot counterattack. | Proposed initial interpretation: adjacent ally in a cardinal direction, any allied creature rather than only wolves; exhausted allies qualify. Check at combat initiation. |
 | Retaliation | Candidate earlier design: resolve a legal counterattack before the incoming attack. | Reconsider under simultaneous damage resolution; it would require a distinct preemptive effect to remain meaningful. |
 | Cleave | Break up to two arrows with a successful attack. | Arrow selection order, Armor interaction, excess breaks and cost. |
-| Ambush | Automatically attack an enemy creature entering the ambusher's legal attack range. | Reaction timing, frequency, AP/exhaustion, counters, interrupted movement, visibility and undo remain open. This replaces the earlier counter-suppression concept; Pack Tactics retains that role. |
+| Ambush | Compulsory automatic attack on an enemy entering the ambusher's legal attack range, including Reach; candidate limit once per turn. Baiting with a cheap or armored creature is intentional counterplay. | Reset timing, AP/exhaustion, counters, interrupted movement, visibility and undo remain open. This replaces the earlier counter-suppression concept; Pack Tactics retains that role. |
 | Regeneration | Restore a broken arrow under a defined condition. | Trigger, frequency, targeting and limits TBD. |
 
 A friendly-fire Whirlwind can intentionally sacrifice an exhausted or damaged ally, free capacity and allow a replacement to be summoned under the normal AP/ownership/exhaustion rules. It must not generate RP for damaging or killing allies. Preserve ordinary friendly dismissal; Whirlwind's tactical benefit is combining sacrifice with enemy damage in one attack. Do not finalize friendly fire or make sacrifice a requirement yet.
@@ -72,7 +72,7 @@ Keep fog of war off during core balance tests. Test it separately after base com
 
 ## Suggested controlled playtests
 
-Keep spells and special creature abilities disabled for the initial comparison of sequential vs simultaneous resolution under both numerical armor and armorless combat. Then enable small ability sets one at a time, including Pack Tactics and consumable Armor, and compare to the baseline. Include equal starting territory and the proposed fourth starting tile for Player 2 (wider deployment), using identical AP/capacity for both players. Compare territorial and aggressive policies, first-player win rate, attack frequency, mutual kills, capacity exchange, creature selection, VP and RP. Fog of war is a separate optional-mode experiment. Revisit Shaman kits only after choosing the combat model.
+Keep spells and special creature abilities disabled for the initial comparison of sequential vs simultaneous resolution under both numerical armor and armorless combat. Then enable small ability sets one at a time, including Pack Tactics and consumable Armor, and compare to the baseline. Use the provisional 4 vs. 6 wider deployment standard (see GDD §3), retaining equal and other asymmetric starting territory as controls, with identical AP/capacity for both players. Compare territorial and aggressive policies, first-player win rate, attack frequency, mutual kills, capacity exchange, creature selection, VP and RP. Fog of war is a separate optional-mode experiment. Revisit Shaman kits only after choosing the combat model.
 
 ## Sequential versus simultaneous armorless combat: heuristic results (December 9, 2026)
 
@@ -85,3 +85,17 @@ Keep spells and special creature abilities disabled for the initial comparison o
 | Forward P2 deployment | 237/60/3 | 220/77/3 | 21.96 → 19.16 |
 
 Wider simultaneous deployment produced 35.65 initiated attacks and 6.39 counters per match, versus 40.56 and 4.33 sequentially. Simultaneous combat reduces initiative bias without solving it (67% first-player wins even in the best tested layout). Test consumable Armor and other abilities separately; these results are heuristic, not Spark balance verification. The AI favors cheap recruitment, omits dismissal and uses a shallow action evaluation. No baseline gameplay change is approved.
+
+## Initial ability ablation: 4 vs. 6 wider deployment
+
+December 9, 2026: 6,750 completed independent heuristic matches (five configurations × nine ordered AI policy pairings × 150 matched seeds), armorless simultaneous combat, per-tile capture, no spells or other abilities. Armor charges persist until consumed; Cave Bear has Armor 1, Jötunn Armor 2. Wolf Pack Tactics suppresses otherwise legal counters when a usable arrow points at an adjacent ally. Armor absorption awards no RP in this test. The first four configurations use unchanged recruitment scoring; the fifth adds illustrative recruitment bonuses for Wolf (+0.15), Bear (+0.22), and Jötunn (+0.44), not calibrated creature values. No timeouts; no-ability controls reproduce previous 4v6 win counts.
+
+| Configuration | P1 wins /150 territorial | Balanced | Aggressive | Aggressive attacks/match | Aggressive kills/match |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Baseline | 57 | 65 | 74 | 29.49 | 16.68 |
+| Armor only | 58 | 63 | 65 | 27.73 | 15.84 |
+| Pack Tactics only | 57 | 65 | 76 | 29.35 | 16.45 |
+| Both | 58 | 63 | 67 | 27.91 | 15.88 |
+| Both + recruitment sensitivity | 79 | 75 | 95 | 19.11 | 9.09 |
+
+In the aggressive mirror, both abilities without recruitment bonuses absorbed 90 hits and prevented 80 legal counters across 150 matches. Jötunn was never recruited in the first four configurations. With recruitment bonuses, 35 Jötnar appeared in the aggressive mirror and 27 in each of the balanced and territorial mirrors. This is a heuristic sensitivity, not evidence that the Jötunn is balanced; other creatures still lack abilities and the heuristic does not plan formations or assess long-term defensive value. The bonus scenario shifts aggressive first-player wins to 95/150 and reduces combat substantially. Aggressive AI continues to struggle against territory-oriented AI. Keep 4v6 as the working standard, not final balance. Next candidates: Reach, Jump and Whirlwind, separately before combining. No gameplay implementation or stat approval.
