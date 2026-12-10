@@ -4,9 +4,9 @@
 >
 > **Decision: Unity 6 + Universal Render Pipeline (URP) + C#**, targeting a visually rich 3D, angled top-down tactical game.
 >
-> **First playable:** offline single-player skirmish against an AI-controlled, randomly selected Summoner.
+> **First playable:** offline single-player skirmish against an AI-controlled, randomly selected Shaman.
 >
-> This document describes **how we intend to build the game**, not new gameplay rules. The repository's [README](../README.md) remains the authoritative source for summoning, arrows, armor, exhaustion, capture, scoring, and unresolved game-design questions.
+> This document describes **how we intend to build the game**, not new gameplay rules. The repository's [README](../README.md) remains the authoritative source for summoning, arrows, armor, exhaustion, capture, scoring, and unresolved game-design questions. The December 10, 2026 v0.4 human-playtest profile is described in the README, [Creature abilities](CREATURE_ABILITIES.md) and [Shaman designs](SHAMAN_DESIGN.md). It is the implementation target, not a claim of implementation. Preserve numerical armor and sequential combat as historical comparison configurations.
 
 ## 1. Why Unity
 
@@ -72,7 +72,7 @@ The battlefield should look like a compact physical/magical tabletop built in a 
 - Units should have **clear silhouettes** and not block selection of neighboring tiles.
 - Distinct magical feedback for **summoning, movement, attacks, armor loss, arrow shattering, capture, exhaustion, death, and victory**.
 
-**Gameplay readability overrides realism.** The user must always be able to identify a creature's arrows, missing arrows, current armor, combat style, owner, and exhaustion state despite the camera angle and fancy materials.
+**Gameplay readability overrides realism.** The user must always be able to identify a creature's arrows, missing arrows, remaining Armor charges if applicable, combat style, owner, and exhaustion state despite the camera angle and fancy materials.
 
 ### Crucial rendering decision: arrows are gameplay UI
 
@@ -85,6 +85,7 @@ Render the creature's intact arrows as world-space rune markers, rings, glyphs, 
 3. Rotate when the unit rotates.
 4. Visibly shatter or disappear when destroyed.
 5. Can be highlighted independently for movement, attack, and capture previews.
+6. Distinguish temporarily disabled intact arrows from destroyed arrows when spell effects are implemented; show Stun, Reach, weather and other relevant status durations without obscuring the board.
 
 The **model is the fantasy**; the **arrow overlay is the authoritative information**.
 
@@ -142,7 +143,7 @@ Build the rules as a **pure, headless C# domain layer** that could run in tests 
 | **Commands / game application** | Convert player or AI intents into validated actions and state transitions | \`Summon\`, \`Move\`, \`Rotate\`, \`Attack\`, \`Capture\`, \`EndTurn\` |
 | **AI** | Evaluate **legal** commands produced by the same rules engine | Territory gain, counterattack danger, advantageous attacks, deployment choices |
 | **Unity presentation** | Position 3D prefabs, draw tile owners/arrows, play effects/audio/animations | \`BoardView\`, \`UnitView\`, \`ArrowView\`, \`CombatVFX\` |
-| **UI/input** | Human selections, action previews, button/touch interactions | Summoner selection, HUD, unit detail, legal destination highlights |
+| **UI/input** | Human selections, action previews, button/touch interactions | Shaman selection, HUD, unit detail, legal destination highlights |
 | **Persistence/platform** | Save/load and build/platform integrations | Local save, settings, Android/iOS builds |
 
 **Never implement the real rules twice** (once in a UI button and again in an AI script). Both player and AI submit the same command types to the same validator/resolver.
@@ -153,8 +154,8 @@ Recommended state concepts:
 
 - \`MatchState\`: turn/round, active player, scores, board, units, AP, seed/history.
 - \`BoardState\`: tile ownership + occupancy as independent attributes.
-- \`UnitState\`: id, owner, grid coordinate, **intact arrow directions**, max/current armor, combat style, exhaustion, capacity cost.
-- \`SummonerState\`: id, roster/available definitions, currently used capacity, current AP.
+- \`UnitState\`: id, owner, grid coordinate, **intact arrow directions**, native/current consumable Armor charges, combat style, exhaustion, capacity cost, movement remaining, disabled arrow mask, temporary statuses and ability reaction flags. Numerical max/current armor belongs to the historical configuration only.
+- \`ShamanState\`: id, roster/available definitions, currently used capacity, current AP. Planned Shaman state adds RP, current spell costs/cap derived from base costs and cast count, a cast-per-turn flag, and RP lockout/expiry through the opponent's following turn.
 - \`ActionCommand\`: explicit, serializable player/AI intent.
 - \`ActionResult\`: legality, new state and a list of presentation events (e.g. moved, arrow destroyed, tile captured, unit died).
 
@@ -164,16 +165,32 @@ Use grid integer coordinates rather than floats for all tactical decisions. The 
 
 ### Unit definitions versus unit instances
 
-- Store **authored static data** (name, capacity cost, max armor, style, base arrows, prefab reference, audiovisual hints) in **ScriptableObjects** or another inspectable data format.
-- Store each **live unit's changing state** (armor, arrows, owner, grid position, exhaustion) in plain serializable C# objects.
+- Store **authored static data** (name, capacity cost, native abilities and charges, style, base arrows, movement, historical max armor if retaining v0.3, prefab reference, audiovisual hints) in **ScriptableObjects** or another inspectable data format.
+- Store each **live unit's changing state** (remaining Armor charges, intact/disabled arrows, owner, grid position, movement remaining, exhaustion, status expiry and reaction usage) in plain serializable C# objects.
 - A unit's actual health/arrows must **not** be maintained only in an Animator, UI script, or ScriptableObject asset.
 - Keep code data-driven: a new wolf or troll should require authoring a definition and prefab, not copy/pasting a special-case combat class.
+
+### Planned Shaman/RP implementation
+
+- Author each Shaman's base minor/major RP prices, optional passive and two spell definitions as data. Keep live RP, cast count, lockout, effect durations and target IDs in serializable rules state, not the HUD. Separate intact arrows from disabled arrows and exhaustion from movement allowance.
+- Add validated spell commands and deterministic reward/effect events to the same headless rules engine used by humans and AI. A valid spell commits atomically, costs RP instead of AP, enforces one cast per turn, and cannot be used during pending movement/rotation or combat. Invalid/cancelled targeting changes nothing. Award capped combat RP immediately; minor casts retain the remainder and major casts drain the pool. Lock RP through the opponent's next turn.
+- Implement counterattack RP multiplier and Rune Fatigue rate as nonnegative configurable values with zero supported. Derive current prices and cap deterministically from the shared cast count; do not refill RP when the cap increases. Define explicit fixed precision/rounding for fractional RP and costs; avoid platform-dependent floating-point drift in authoritative state. Include reward coefficients and settings in replay configuration. v0.4 defaults: 20% linear fatigue, zero counterattack RP, 50% target base cost per arrow break and 100% per kill; no numerical damage or Armor-absorption reward. Keep zero fatigue available. Expose in development Tweaks now and consider custom-game settings later.
+- Provide non-mutating legal targeting/forecasts; HUD exposes RP/cap, both prices, spell availability and lockout. AI submits identical validated actions. Tests cover cap, immediate earn-and-cast, fractional values, minor remainder, major drain, both fatigue cases, lockout, turn boundaries, counterattack multiplier, invalid casts, status effects and replay parity.
+- Preserve and benchmark the v0.3 baseline and capture-per-tile/Tactician experiments independently before enabling new powers; do not implement unspecified roster effects. See [GDD §12](../README.md#12-shamans-rune-points-and-spells).
+
+### v0.4 rules profile and ability transactions
+
+- Default 7×7 map, 4 vs. 6 wider role-relative back-row deployment (randomize first player before assigning territory), 10 AP and base capacity 10, 1 AP per tile changing ownership, all-or-nothing Capture. Gilded Jarl changes capacity and summoning AP explicitly.
+- Unit definitions describe native abilities; instances own remaining Armor, disabled arrow masks, per-turn Ambush consumption and temporary modifiers. No separate universal numerical armor in v0.4. Native charge restoration must not overwrite bonus Armor incorrectly.
+- Combat snapshots eligible attacks and counters before damage; resolve deterministic arrow choices, multiple target hits/charges, deaths, capacity and RP as one transaction. Controller choices may pause even during the opponent's turn. Ability interactions: Jump path, Reach blocked rays, Pack Tactics, Ambush entry reaction (once per enemy turn), Whirlwind multi-target. Revalidate movement after reaction-induced arrow loss, and record interrupted paths and choices.
+- Optional fog-of-war visibility is derived from ownership and adjacency independently of arrow state. Fog mode undo does not refund movement AP. Do not leak hidden state through previews or AI; fog disabled by default. Ambush-resolved movement should not undo a committed combat result; final undo edge cases require tests.
+- Preserve versioned configuration for v0.3 and controlled ablations; separate AI evaluation weights from authored stats. Reference simulator is independent Python and its results are hypotheses rather than proof of Spark balance.
 
 ### Determinism and reproducibility
 
 - Combat resolution is rule-driven: no hidden hit rolls.
 - **Berserker's random arrow loss** is the explicitly allowed randomness. Use a **seeded, state-owned random source** and record the selection in action results for replays/debugging.
-- If the AI chooses a random Summoner, that choice is made at **match creation** and recorded in the match setup/seed.
+- If the AI chooses a random Shaman, that choice is made at **match creation** and recorded in the match setup/seed.
 - Build an append-only **action/event log** suitable for deterministic replay and eventually authoritative online play.
 - Animations must not be able to change the result of an action; they play **after the command has been resolved**.
 
@@ -196,7 +213,7 @@ Runes-of-Yggdrasil/
 │       ├── Prefabs/
 │       ├── Scenes/
 │       │   ├── Boot.unity
-│       │   ├── SummonerSelect.unity
+│       │   ├── ShamanSelect.unity
 │       │   ├── Skirmish.unity
 │       │   └── Results.unity
 │       ├── Scripts/
@@ -315,7 +332,7 @@ The MVP must prove the **real turn-based game is fun**, not merely display a coo
 - [ ] Implement AP (10 per turn) and capacity (10 active).
 - [ ] Legal moves based on intact arrows; rotation costing AP.
 - [ ] Summon only onto an **empty, owned tile**; no distance/frontline restriction; newborn unit exhausted.
-- [ ] Combat, automatic eligible counterattacks, 1/2/4 damage, armor reset, arrow loss and death.
+- [ ] Armorless simultaneous combat with pre-exchange eligibility snapshot, consumable Armor, arrow loss and death. Historical control retains numerical 1/2/4 damage and sequential counterattacks.
 - [ ] Attack or Capture **exhausts** the acting creature; defensive counterattacks still work.
 - [ ] Capture **all eligible adjacent arrow-directed tiles in one action**; enemy-occupied targets are protected.
 - [ ] Persistent ownership; round scoring and win detection.
@@ -325,7 +342,7 @@ The MVP must prove the **real turn-based game is fun**, not merely display a coo
 
 - [ ] Build a **7×7** clickable board using simple primitive meshes.
 - [ ] Add ownership coloring, logical arrow overlays, legal-action highlights and basic 3D placeholders.
-- [ ] Summoner selection; randomly select an opposing AI Summoner.
+- [ ] Shaman selection; randomly select an opposing AI Shaman.
 - [ ] Build functional HUD, action buttons, attack previews, Controller arrow-choice interface and result screen.
 - [ ] Add a basic legal-move, weighted-evaluation AI.
 - [ ] Play a **whole match** from selection to victory/defeat with no developer shortcuts.
@@ -350,7 +367,7 @@ The MVP must prove the **real turn-based game is fun**, not merely display a coo
 ### Milestone 5: Expand carefully
 
 - [ ] Increase the creature roster after validating different arrow patterns and style matchups.
-- [ ] Introduce a small, explicitly specified spell set.
+- [ ] Implement configurable combat-earned RP, immediate capped rewards, casting/lockout, Rune Fatigue and counterattack RP as specified in README §12; implement all eight v0.4 kits with tests and human balance benchmarks.
 - [ ] Improve AI difficulty and deployment tactics.
 - [ ] Add alternate maps/visual themes.
 - [ ] Resolve open balance/tie/stalemate rules in README.
@@ -361,10 +378,10 @@ The MVP must prove the **real turn-based game is fun**, not merely display a coo
 
 A person can:
 
-1. Launch the game and select a Summoner.
-2. Fight a random AI-controlled Summoner.
+1. Launch the game and select a Shaman.
+2. Fight a random AI-controlled Shaman.
 3. Summon a model onto an **owned tile**, move and rotate it.
-4. Attack an enemy with directional arrows, armor breaks, and conditional counterattacks.
+4. Attack an enemy with directional arrows, consumable Armor, simultaneous conditional counterattacks and arrow loss.
 5. Capture all eligible pointed-at tiles in one action without capturing **enemy-occupied** targets.
 6. See exhaustion prevent the creature from attacking/capturing twice.
 7. Watch score accumulate based on **persistent tile ownership**.
@@ -381,7 +398,7 @@ If that works with temporary models, the game already exists. Better art can fol
 - A custom 3D modeling/rigging pipeline or procedural AI-generated creature factory.
 - RPG-style combat stats, physics-based movement, arbitrary equipment systems.
 - Massive open worlds, free-moving characters, complex navigation meshes.
-- Unfinalized chain combos, diagonal arrows, spell subsystems, or elaborate Summoner powers.
+- Unfinalized chain combos, diagonal arrows, or unapproved Shaman powers beyond the agreed RP/spell framework.
 - An expensive backend, cloud database, or live-ops platform for an **offline skirmish**.
 
 ## 11. Reference documentation (checked October 2026)
