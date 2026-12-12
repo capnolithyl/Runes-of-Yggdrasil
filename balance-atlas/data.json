@@ -38,7 +38,20 @@
       "spell": "Hrím",
       "effect": "Friendly creatures gain optional sliding along intact arrows until blocked. Normal movement remains available. Each slide costs one movement step (and one AP in Conquest).",
       "rp": 4,
-      "status": "S9 · proposed selection"
+      "status": "Selected"
+    },
+    {
+      "id": "fate",
+      "name": "Fatebinder",
+      "short": "Fate",
+      "symbol": "ᛈ",
+      "color": "#b4a0d9",
+      "role": "Disruption / sacrifice",
+      "passive": "Foreordained: gain 1 RP whenever a friendly creature dies in combat, subject to normal RP caps and casting locks. Dismissals and Ragnarök deaths do not count.",
+      "spell": "Norn’s Binding",
+      "effect": "Stun one enemy creature: no activation, counterattack or Ambush. Arrows and armor remain intact. Expires at the next round start in Conquest, or after the target player’s next turn in Jötunncide.",
+      "rp": 6,
+      "status": "Selected"
     },
     {
       "id": "generic",
@@ -751,6 +764,798 @@
       "rpSpent": [
         8.8,
         20.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 11,
+      "turns": null,
+      "actions": 106,
+      "attacks": 33,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 12,
+      "turns": null,
+      "actions": 107,
+      "attacks": 31,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 15,
+      "turns": null,
+      "actions": 126,
+      "attacks": 45,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        31.2,
+        20.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "far",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 10,
+      "turns": null,
+      "actions": 86,
+      "attacks": 24,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        21.6,
+        4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 8,
+      "turns": null,
+      "actions": 65,
+      "attacks": 10,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        6,
+        4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 23,
+      "turns": null,
+      "actions": 212,
+      "attacks": 70,
+      "casts": [
+        1,
+        7
+      ],
+      "rpSpent": [
+        4,
+        67.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 16,
+      "turns": null,
+      "actions": 157,
+      "attacks": 50,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        28,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 7,
+      "turns": null,
+      "actions": 55,
+      "attacks": 13,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 13,
+      "turns": null,
+      "actions": 106,
+      "attacks": 31,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        31.2,
+        20.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "far",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 12,
+      "turns": null,
+      "actions": 94,
+      "attacks": 22,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        21.6,
+        4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 11,
+      "turns": null,
+      "actions": 93,
+      "attacks": 28,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        21.6,
+        4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 15,
+      "turns": null,
+      "actions": 125,
+      "attacks": 33,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 19,
+      "turns": null,
+      "actions": 168,
+      "attacks": 55,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 14,
+      "turns": null,
+      "actions": 130,
+      "attacks": 39,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 11,
+      "turns": null,
+      "actions": 84,
+      "attacks": 19,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        13.2,
+        8.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "far",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 14,
+      "turns": null,
+      "actions": 122,
+      "attacks": 44,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        31.2,
+        8.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 13,
+      "turns": null,
+      "actions": 104,
+      "attacks": 23,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        31.2,
+        4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 12,
+      "turns": null,
+      "actions": 106,
+      "attacks": 33,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 14,
+      "turns": null,
+      "actions": 130,
+      "attacks": 44,
+      "casts": [
+        3,
+        4
+      ],
+      "rpSpent": [
+        14.4,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 9,
+      "turns": null,
+      "actions": 74,
+      "attacks": 21,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 13,
+      "turns": null,
+      "actions": 109,
+      "attacks": 32,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        21.6,
+        8.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "far",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 10,
+      "turns": null,
+      "actions": 81,
+      "attacks": 25,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        13.2,
+        8.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 10,
+      "turns": null,
+      "actions": 79,
+      "attacks": 21,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        13.2,
+        0
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 15,
+      "turns": null,
+      "actions": 113,
+      "attacks": 26,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 9,
+      "turns": null,
+      "actions": 70,
+      "attacks": 15,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 12,
+      "turns": null,
+      "actions": 101,
+      "attacks": 32,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        13.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 10,
+      "turns": null,
+      "actions": 87,
+      "attacks": 27,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        13.2,
+        4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "far",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 8,
+      "turns": null,
+      "actions": 68,
+      "attacks": 17,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        13.2,
+        4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 19,
+      "turns": null,
+      "actions": 159,
+      "attacks": 52,
+      "casts": [
+        5,
+        2
+      ],
+      "rpSpent": [
+        42,
+        8.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 9,
+      "turns": null,
+      "actions": 71,
+      "attacks": 19,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 17,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        13.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 13,
+      "turns": null,
+      "actions": 104,
+      "attacks": 19,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 12,
+      "turns": null,
+      "actions": 105,
+      "attacks": 30,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        31.2,
+        8.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "far",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 9,
+      "turns": null,
+      "actions": 70,
+      "attacks": 13,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        6,
+        4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 12,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        6,
+        0
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": 10,
+      "turns": null,
+      "actions": 86,
+      "attacks": 20,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
       ],
       "ragnarok": false
     },
@@ -3044,6 +3849,798 @@
     },
     {
       "mode": "Jotunncide",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 116,
+      "actions": 116,
+      "attacks": 65,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        14.4,
+        42
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 116,
+      "actions": 116,
+      "attacks": 68,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        36,
+        31.2
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 107,
+      "actions": 107,
+      "attacks": 63,
+      "casts": [
+        5,
+        3
+      ],
+      "rpSpent": [
+        42,
+        14.4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "far",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 101,
+      "actions": 101,
+      "attacks": 72,
+      "casts": [
+        5,
+        6
+      ],
+      "rpSpent": [
+        42,
+        36
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 66,
+      "casts": [
+        4,
+        6
+      ],
+      "rpSpent": [
+        31.2,
+        36
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 735405142,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 94,
+      "actions": 94,
+      "attacks": 66,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        36,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 0.5,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 65,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        8.8,
+        42
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 70,
+      "casts": [
+        5,
+        5
+      ],
+      "rpSpent": [
+        28,
+        42
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 68,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        21.6,
+        8.8
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "far",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 88,
+      "actions": 88,
+      "attacks": 72,
+      "casts": [
+        4,
+        6
+      ],
+      "rpSpent": [
+        31.2,
+        36
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 58,
+      "actions": 58,
+      "attacks": 56,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        21.6,
+        28
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 860992074,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 71,
+      "actions": 71,
+      "attacks": 63,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        44.8,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 83,
+      "actions": 83,
+      "attacks": 67,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        4,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 72,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        28,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 111,
+      "actions": 111,
+      "attacks": 69,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        31.2,
+        8.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "far",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 126,
+      "actions": 126,
+      "attacks": 72,
+      "casts": [
+        4,
+        6
+      ],
+      "rpSpent": [
+        31.2,
+        36
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 91,
+      "actions": 91,
+      "attacks": 63,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        31.2,
+        54.4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1172289301,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 69,
+      "actions": 69,
+      "attacks": 63,
+      "casts": [
+        7,
+        3
+      ],
+      "rpSpent": [
+        44.8,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 91,
+      "actions": 91,
+      "attacks": 64,
+      "casts": [
+        3,
+        4
+      ],
+      "rpSpent": [
+        14.4,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 82,
+      "actions": 82,
+      "attacks": 67,
+      "casts": [
+        5,
+        5
+      ],
+      "rpSpent": [
+        28,
+        42
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 82,
+      "actions": 82,
+      "attacks": 62,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        21.6,
+        14.4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "far",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 94,
+      "actions": 94,
+      "attacks": 69,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        54,
+        28
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 46,
+      "actions": 46,
+      "attacks": 43,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        21.6,
+        28
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1289509414,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 59,
+      "actions": 59,
+      "attacks": 56,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        28,
+        31.2
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 71,
+      "actions": 71,
+      "attacks": 61,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "fate",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 111,
+      "actions": 111,
+      "attacks": 69,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        31.2
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 1,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 83,
+      "actions": 83,
+      "attacks": 62,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        31.2,
+        8.8
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "far",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 71,
+      "casts": [
+        4,
+        6
+      ],
+      "rpSpent": [
+        31.2,
+        36
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 82,
+      "actions": 82,
+      "attacks": 65,
+      "casts": [
+        3,
+        6
+      ],
+      "rpSpent": [
+        21.6,
+        36
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1894898862,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 71,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        54.4,
+        42
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "fate",
+      "result": 0.5,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 64,
+      "casts": [
+        3,
+        4
+      ],
+      "rpSpent": [
+        14.4,
+        31.2
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 112,
+      "actions": 112,
+      "attacks": 74,
+      "casts": [
+        5,
+        5
+      ],
+      "rpSpent": [
+        28,
+        42
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "blood",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 70,
+      "actions": 70,
+      "attacks": 56,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        13.2,
+        14.4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "far",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 76,
+      "actions": 76,
+      "attacks": 60,
+      "casts": [
+        4,
+        3
+      ],
+      "rpSpent": [
+        31.2,
+        14.4
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "storm",
+      "result": 0.5,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 66,
+      "casts": [
+        5,
+        6
+      ],
+      "rpSpent": [
+        42,
+        36
+      ],
+      "ragnarok": true
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2041514042,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "fate",
+      "result": 0,
+      "source": "fateR6",
+      "rounds": null,
+      "turns": 42,
+      "actions": 42,
+      "attacks": 38,
+      "casts": [
+        4,
+        3
+      ],
+      "rpSpent": [
+        20.8,
+        21.6
+      ],
+      "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
       "seed": 259337693,
       "firstColor": 0,
       "p1": "blood",
@@ -4637,6 +6234,11 @@
       "name": "Stormweaver S9 screen",
       "seeds": 12,
       "note": "Frost Aura + Hrím against Bloodcaller, Farseer and generic. Primary games only."
+    },
+    "fateR6": {
+      "name": "Fatebinder passive screen · R6",
+      "seeds": 6,
+      "note": "Foreordained + Norn’s Binding at 6 RP, against Bloodcaller, Farseer and S9 Stormweaver. Primary games only; all no-passive, Predestination, other cost variants and color audits excluded."
     }
   }
 }
