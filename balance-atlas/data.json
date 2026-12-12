@@ -54,6 +54,19 @@
       "status": "Selected"
     },
     {
+      "id": "life",
+      "name": "Lifekeeper",
+      "short": "Life",
+      "symbol": "ᛒ",
+      "color": "#81ba89",
+      "role": "Healing / preservation",
+      "passive": "Sanctity of Life: friendly creatures with any destroyed original arrows cannot counterattack. Eligibility is checked before combat; armor loss alone does not disable retaliation. Full-health Wisps can counterattack.",
+      "spell": "Iðunn’s Blessing",
+      "effect": "Restore one chosen destroyed original arrow on a living friendly creature, including stunned or exhausted allies. Does not restore armor, clear status effects or resurrect destroyed creatures.",
+      "rp": 5,
+      "status": "Selected"
+    },
+    {
       "id": "generic",
       "name": "No Shaman",
       "short": "Generic",
@@ -590,6 +603,3750 @@
         13.2
       ],
       "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 93,
+      "attacks": 22,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 87,
+      "attacks": 25,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 91,
+      "attacks": 24,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        21.6,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 135,
+      "attacks": 41,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 75,
+      "attacks": 18,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 128,
+      "attacks": 43,
+      "casts": [
+        3,
+        4
+      ],
+      "rpSpent": [
+        18,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 81,
+      "attacks": 19,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 69,
+      "attacks": 15,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 23,
+      "turns": null,
+      "actions": 231,
+      "attacks": 97,
+      "casts": [
+        8,
+        3
+      ],
+      "rpSpent": [
+        54.4,
+        18
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 105,
+      "attacks": 29,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        20.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 16,
+      "turns": null,
+      "actions": 129,
+      "attacks": 35,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        31.2,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 105,
+      "attacks": 33,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 17,
+      "turns": null,
+      "actions": 146,
+      "attacks": 42,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        11,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 99,
+      "attacks": 23,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        21.6
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 96,
+      "attacks": 28,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 18,
+      "turns": null,
+      "actions": 183,
+      "attacks": 66,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 20,
+      "turns": null,
+      "actions": 197,
+      "attacks": 69,
+      "casts": [
+        8,
+        2
+      ],
+      "rpSpent": [
+        54.4,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 116,
+      "attacks": 31,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        20.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 90,
+      "attacks": 21,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        21.6,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 75,
+      "attacks": 17,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 97,
+      "attacks": 28,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 77,
+      "attacks": 21,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 104,
+      "attacks": 22,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 116,
+      "attacks": 31,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 102,
+      "attacks": 27,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 109,
+      "attacks": 27,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 83,
+      "attacks": 20,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        13.2,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 95,
+      "attacks": 20,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 73,
+      "attacks": 16,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 107,
+      "attacks": 26,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        21.6
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 97,
+      "attacks": 25,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 69,
+      "attacks": 16,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 142,
+      "attacks": 42,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        18
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 121,
+      "attacks": 31,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 103,
+      "attacks": 30,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        21.6,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 18,
+      "turns": null,
+      "actions": 154,
+      "attacks": 38,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 74,
+      "attacks": 14,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        5,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 91,
+      "attacks": 26,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 100,
+      "attacks": 20,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 110,
+      "attacks": 27,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 114,
+      "attacks": 31,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        14.4,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 72,
+      "attacks": 13,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 119,
+      "attacks": 29,
+      "casts": [
+        4,
+        0
+      ],
+      "rpSpent": [
+        31.2,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 104,
+      "attacks": 30,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 81,
+      "attacks": 19,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 95,
+      "attacks": 30,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        5,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 111,
+      "attacks": 41,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        5,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 126,
+      "attacks": 33,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 88,
+      "attacks": 22,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 108,
+      "attacks": 34,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 105,
+      "attacks": 30,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        21.6,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 7,
+      "turns": null,
+      "actions": 59,
+      "attacks": 16,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 131,
+      "attacks": 51,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        11,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 105,
+      "attacks": 32,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 102,
+      "attacks": 31,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        11,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 95,
+      "attacks": 26,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 112,
+      "attacks": 32,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 127,
+      "attacks": 42,
+      "casts": [
+        5,
+        1
+      ],
+      "rpSpent": [
+        28,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 15,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        13.2,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 126,
+      "attacks": 35,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 13,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 64,
+      "attacks": 12,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        6
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 97,
+      "attacks": 26,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 74,
+      "attacks": 16,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 88,
+      "attacks": 23,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 96,
+      "attacks": 35,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 98,
+      "attacks": 29,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        21.6,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 78,
+      "attacks": 19,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 129,
+      "attacks": 45,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        11,
+        28
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 85,
+      "attacks": 25,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 112,
+      "attacks": 36,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 98,
+      "attacks": 19,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 114,
+      "attacks": 29,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 102,
+      "attacks": 29,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 107,
+      "attacks": 33,
+      "casts": [
+        5,
+        1
+      ],
+      "rpSpent": [
+        42,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 66,
+      "attacks": 15,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 122,
+      "attacks": 39,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        11,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 74,
+      "attacks": 16,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 68,
+      "attacks": 17,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 16,
+      "turns": null,
+      "actions": 130,
+      "attacks": 32,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 140,
+      "attacks": 46,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        20.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 80,
+      "attacks": 20,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 129,
+      "attacks": 42,
+      "casts": [
+        6,
+        1
+      ],
+      "rpSpent": [
+        54,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 90,
+      "attacks": 20,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        5,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 98,
+      "attacks": 30,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 117,
+      "attacks": 37,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        11,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 21,
+      "turns": null,
+      "actions": 180,
+      "attacks": 54,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        5,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 121,
+      "attacks": 37,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 135,
+      "attacks": 46,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 98,
+      "attacks": 29,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 20,
+      "turns": null,
+      "actions": 166,
+      "attacks": 50,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        31.2,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 101,
+      "attacks": 28,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        11,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 126,
+      "attacks": 36,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        11,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 16,
+      "turns": null,
+      "actions": 133,
+      "attacks": 41,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        11,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 120,
+      "attacks": 32,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 107,
+      "attacks": 27,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 95,
+      "attacks": 22,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 77,
+      "attacks": 22,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 122,
+      "attacks": 37,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        31.2,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 103,
+      "attacks": 34,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        5,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 116,
+      "attacks": 31,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        5,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 119,
+      "attacks": 36,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        5,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 78,
+      "attacks": 17,
+      "casts": [
+        0,
+        0
+      ],
+      "rpSpent": [
+        0,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 94,
+      "attacks": 22,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 71,
+      "attacks": 15,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 107,
+      "attacks": 32,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 77,
+      "attacks": 22,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        21.6,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 21,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 17,
+      "turns": null,
+      "actions": 151,
+      "attacks": 47,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        11,
+        28
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 71,
+      "attacks": 18,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        11,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 66,
+      "attacks": 16,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        5,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 104,
+      "attacks": 33,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        18
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 121,
+      "attacks": 33,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        20.8,
+        11
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 16,
+      "turns": null,
+      "actions": 132,
+      "attacks": 34,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 99,
+      "attacks": 27,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        13.2,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 94,
+      "attacks": 30,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 78,
+      "attacks": 23,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 93,
+      "attacks": 24,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 74,
+      "attacks": 20,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 12,
+      "turns": null,
+      "actions": 107,
+      "attacks": 31,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 18,
+      "turns": null,
+      "actions": 183,
+      "attacks": 68,
+      "casts": [
+        5,
+        0
+      ],
+      "rpSpent": [
+        28,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 86,
+      "attacks": 16,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 20,
+      "turns": null,
+      "actions": 179,
+      "attacks": 46,
+      "casts": [
+        5,
+        0
+      ],
+      "rpSpent": [
+        42,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 96,
+      "attacks": 31,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        5,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 13,
+      "turns": null,
+      "actions": 128,
+      "attacks": 43,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 91,
+      "attacks": 30,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        5,
+        13.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 17,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 64,
+      "attacks": 9,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 83,
+      "attacks": 25,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 17,
+      "turns": null,
+      "actions": 144,
+      "attacks": 43,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        18
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 130,
+      "attacks": 39,
+      "casts": [
+        4,
+        0
+      ],
+      "rpSpent": [
+        31.2,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 78,
+      "attacks": 22,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 9,
+      "turns": null,
+      "actions": 75,
+      "attacks": 16,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 91,
+      "attacks": 24,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        6
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 94,
+      "attacks": 26,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 99,
+      "attacks": 29,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 16,
+      "turns": null,
+      "actions": 154,
+      "attacks": 57,
+      "casts": [
+        7,
+        1
+      ],
+      "rpSpent": [
+        44.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 7,
+      "turns": null,
+      "actions": 61,
+      "attacks": 13,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 10,
+      "turns": null,
+      "actions": 80,
+      "attacks": 16,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        13.2,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 11,
+      "turns": null,
+      "actions": 102,
+      "attacks": 34,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 8,
+      "turns": null,
+      "actions": 65,
+      "attacks": 14,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 15,
+      "turns": null,
+      "actions": 124,
+      "attacks": 31,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        6
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": 7,
+      "turns": null,
+      "actions": 54,
+      "attacks": 12,
+      "casts": [
+        0,
+        0
+      ],
+      "rpSpent": [
+        0,
+        0
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": 14,
+      "turns": null,
+      "actions": 130,
+      "attacks": 40,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
     },
     {
       "mode": "Conquest",
@@ -3113,6 +6870,3750 @@
     },
     {
       "mode": "Jotunncide",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 79,
+      "actions": 79,
+      "attacks": 66,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        36,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 128,
+      "actions": 128,
+      "attacks": 77,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        20.8,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 110,
+      "actions": 110,
+      "attacks": 70,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        42,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 67,
+      "casts": [
+        7,
+        3
+      ],
+      "rpSpent": [
+        56,
+        14.4
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 88,
+      "actions": 88,
+      "attacks": 72,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 78,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        68,
+        67.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 68,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        56,
+        36
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 177437356,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 83,
+      "actions": 83,
+      "attacks": 71,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        28,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 89,
+      "actions": 89,
+      "attacks": 69,
+      "casts": [
+        4,
+        6
+      ],
+      "rpSpent": [
+        20.8,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 99,
+      "actions": 99,
+      "attacks": 75,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        44.8,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 116,
+      "actions": 116,
+      "attacks": 73,
+      "casts": [
+        2,
+        7
+      ],
+      "rpSpent": [
+        13.2,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 104,
+      "actions": 104,
+      "attacks": 69,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        68,
+        28
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 79,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        68,
+        44.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 79,
+      "actions": 79,
+      "attacks": 66,
+      "casts": [
+        5,
+        3
+      ],
+      "rpSpent": [
+        35,
+        21.6
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 81,
+      "actions": 81,
+      "attacks": 66,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        45,
+        36
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 374115388,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 126,
+      "actions": 126,
+      "attacks": 74,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        54.4,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 89,
+      "actions": 89,
+      "attacks": 72,
+      "casts": [
+        4,
+        7
+      ],
+      "rpSpent": [
+        20.8,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 85,
+      "actions": 85,
+      "attacks": 66,
+      "casts": [
+        5,
+        6
+      ],
+      "rpSpent": [
+        28,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 111,
+      "actions": 111,
+      "attacks": 80,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        42,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 64,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        45,
+        20.8
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 114,
+      "actions": 114,
+      "attacks": 73,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        45,
+        20.8
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 110,
+      "actions": 110,
+      "attacks": 74,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        56,
+        54
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        7,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 69,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        68,
+        54.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 385207902,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 71,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        36,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 75,
+      "actions": 75,
+      "attacks": 64,
+      "casts": [
+        3,
+        6
+      ],
+      "rpSpent": [
+        14.4,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 71,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        36,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 69,
+      "casts": [
+        3,
+        6
+      ],
+      "rpSpent": [
+        21.6,
+        45
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 83,
+      "actions": 83,
+      "attacks": 69,
+      "casts": [
+        7,
+        2
+      ],
+      "rpSpent": [
+        56,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 73,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 87,
+      "actions": 87,
+      "attacks": 73,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        56,
+        54
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 91,
+      "actions": 91,
+      "attacks": 69,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        45,
+        36
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 606112768,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 77,
+      "actions": 77,
+      "attacks": 70,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 63,
+      "casts": [
+        2,
+        6
+      ],
+      "rpSpent": [
+        8.8,
+        45
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 128,
+      "actions": 128,
+      "attacks": 72,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        36,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 101,
+      "actions": 101,
+      "attacks": 73,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        67.2,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 92,
+      "actions": 92,
+      "attacks": 66,
+      "casts": [
+        5,
+        3
+      ],
+      "rpSpent": [
+        35,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 128,
+      "actions": 128,
+      "attacks": 78,
+      "casts": [
+        8,
+        3
+      ],
+      "rpSpent": [
+        68,
+        14.4
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 122,
+      "actions": 122,
+      "attacks": 76,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        68,
+        31.2
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 85,
+      "actions": 85,
+      "attacks": 74,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        45,
+        54.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 736533860,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 98,
+      "actions": 98,
+      "attacks": 67,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 115,
+      "actions": 115,
+      "attacks": 71,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        28,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 146,
+      "actions": 146,
+      "attacks": 79,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 124,
+      "actions": 124,
+      "attacks": 71,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        31.2,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 74,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        68,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 90,
+      "actions": 90,
+      "attacks": 78,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        68,
+        28
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 78,
+      "casts": [
+        8,
+        3
+      ],
+      "rpSpent": [
+        68,
+        21.6
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 76,
+      "actions": 76,
+      "attacks": 73,
+      "casts": [
+        8,
+        6
+      ],
+      "rpSpent": [
+        68,
+        36
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 785934440,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 76,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        44.8,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        8
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 91,
+      "actions": 91,
+      "attacks": 69,
+      "casts": [
+        4,
+        6
+      ],
+      "rpSpent": [
+        20.8,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 92,
+      "actions": 92,
+      "attacks": 71,
+      "casts": [
+        3,
+        6
+      ],
+      "rpSpent": [
+        14.4,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 124,
+      "actions": 124,
+      "attacks": 78,
+      "casts": [
+        5,
+        6
+      ],
+      "rpSpent": [
+        42,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 65,
+      "casts": [
+        6,
+        3
+      ],
+      "rpSpent": [
+        45,
+        14.4
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 63,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        45,
+        36
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        7,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 127,
+      "actions": 127,
+      "attacks": 73,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 96,
+      "actions": 96,
+      "attacks": 66,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        45,
+        36
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083126862,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 86,
+      "actions": 86,
+      "attacks": 74,
+      "casts": [
+        9,
+        8
+      ],
+      "rpSpent": [
+        64.8,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        8
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 129,
+      "actions": 129,
+      "attacks": 68,
+      "casts": [
+        4,
+        7
+      ],
+      "rpSpent": [
+        20.8,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 76,
+      "casts": [
+        4,
+        7
+      ],
+      "rpSpent": [
+        20.8,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 122,
+      "actions": 122,
+      "attacks": 77,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        42,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 87,
+      "actions": 87,
+      "attacks": 67,
+      "casts": [
+        7,
+        3
+      ],
+      "rpSpent": [
+        56,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 92,
+      "actions": 92,
+      "attacks": 71,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        45,
+        28
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 82,
+      "actions": 82,
+      "attacks": 66,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        35,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 71,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        68,
+        28
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1083843895,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 80,
+      "actions": 80,
+      "attacks": 71,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        54.4,
+        35
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 105,
+      "actions": 105,
+      "attacks": 72,
+      "casts": [
+        3,
+        6
+      ],
+      "rpSpent": [
+        14.4,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 116,
+      "actions": 116,
+      "attacks": 71,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        44.8,
+        45
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 142,
+      "actions": 142,
+      "attacks": 73,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        31.2,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 71,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        68,
+        20.8
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 73,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        45,
+        28
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 105,
+      "actions": 105,
+      "attacks": 73,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 37,
+      "actions": 37,
+      "attacks": 33,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        11,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1114136501,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 114,
+      "actions": 114,
+      "attacks": 76,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 69,
+      "casts": [
+        2,
+        7
+      ],
+      "rpSpent": [
+        8.8,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        7
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 132,
+      "actions": 132,
+      "attacks": 73,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        36,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 110,
+      "actions": 110,
+      "attacks": 71,
+      "casts": [
+        5,
+        6
+      ],
+      "rpSpent": [
+        42,
+        45
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 90,
+      "actions": 90,
+      "attacks": 76,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 85,
+      "actions": 85,
+      "attacks": 69,
+      "casts": [
+        7,
+        2
+      ],
+      "rpSpent": [
+        56,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 98,
+      "actions": 98,
+      "attacks": 69,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        56,
+        54
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        10,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 104,
+      "actions": 104,
+      "attacks": 68,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        56,
+        36
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1271866891,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 76,
+      "actions": 76,
+      "attacks": 66,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        36,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 81,
+      "actions": 81,
+      "attacks": 68,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        8.8,
+        35
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 77,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        28,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 130,
+      "actions": 130,
+      "attacks": 68,
+      "casts": [
+        3,
+        7
+      ],
+      "rpSpent": [
+        21.6,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 104,
+      "actions": 104,
+      "attacks": 70,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        20.8
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 89,
+      "actions": 89,
+      "attacks": 72,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        45,
+        28
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 72,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        68,
+        42
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 81,
+      "actions": 81,
+      "attacks": 69,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        68,
+        44.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1470107448,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 75,
+      "casts": [
+        9,
+        7
+      ],
+      "rpSpent": [
+        64.8,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        8
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 130,
+      "actions": 130,
+      "attacks": 70,
+      "casts": [
+        2,
+        7
+      ],
+      "rpSpent": [
+        8.8,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 91,
+      "actions": 91,
+      "attacks": 71,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        35
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 95,
+      "actions": 95,
+      "attacks": 78,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        54,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 88,
+      "actions": 88,
+      "attacks": 72,
+      "casts": [
+        7,
+        2
+      ],
+      "rpSpent": [
+        56,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 73,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        56,
+        36
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        7,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 114,
+      "actions": 114,
+      "attacks": 70,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        56,
+        42
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 68,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        45,
+        44.8
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1523597341,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 69,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        44.8,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 68,
+      "casts": [
+        1,
+        7
+      ],
+      "rpSpent": [
+        4,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 115,
+      "actions": 115,
+      "attacks": 77,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 73,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        67.2,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 68,
+      "actions": 68,
+      "attacks": 59,
+      "casts": [
+        5,
+        2
+      ],
+      "rpSpent": [
+        35,
+        8.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 116,
+      "actions": 116,
+      "attacks": 74,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        56,
+        28
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 98,
+      "actions": 98,
+      "attacks": 71,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        45,
+        42
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 52,
+      "actions": 52,
+      "attacks": 49,
+      "casts": [
+        4,
+        5
+      ],
+      "rpSpent": [
+        26,
+        28
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1689778778,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 74,
+      "casts": [
+        7,
+        8
+      ],
+      "rpSpent": [
+        44.8,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 91,
+      "actions": 91,
+      "attacks": 75,
+      "casts": [
+        3,
+        7
+      ],
+      "rpSpent": [
+        14.4,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 75,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        20.8,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 132,
+      "actions": 132,
+      "attacks": 73,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        54,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 95,
+      "actions": 95,
+      "attacks": 73,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        68,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 98,
+      "actions": 98,
+      "attacks": 73,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        56,
+        36
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 101,
+      "actions": 101,
+      "attacks": 73,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 85,
+      "actions": 85,
+      "attacks": 69,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        45,
+        44.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        7,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1752595543,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 70,
+      "actions": 70,
+      "attacks": 66,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        35
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        7
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 113,
+      "actions": 113,
+      "attacks": 73,
+      "casts": [
+        1,
+        8
+      ],
+      "rpSpent": [
+        4,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 77,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        20.8,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 122,
+      "actions": 122,
+      "attacks": 73,
+      "casts": [
+        4,
+        7
+      ],
+      "rpSpent": [
+        31.2,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 74,
+      "actions": 74,
+      "attacks": 63,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 72,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        56,
+        28
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 116,
+      "actions": 116,
+      "attacks": 72,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        56,
+        42
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 68,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        56,
+        44.8
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1755324698,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 104,
+      "actions": 104,
+      "attacks": 67,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 60,
+      "casts": [
+        4,
+        5
+      ],
+      "rpSpent": [
+        20.8,
+        35
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 126,
+      "actions": 126,
+      "attacks": 73,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        20.8,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 88,
+      "actions": 88,
+      "attacks": 73,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        42,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 90,
+      "actions": 90,
+      "attacks": 72,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        56,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 124,
+      "actions": 124,
+      "attacks": 73,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        56,
+        44.8
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 81,
+      "actions": 81,
+      "attacks": 70,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        35,
+        31.2
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 66,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        45,
+        44.8
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1948586309,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 78,
+      "actions": 78,
+      "attacks": 65,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        36,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 69,
+      "actions": 69,
+      "attacks": 59,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        36,
+        26
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 77,
+      "casts": [
+        7,
+        8
+      ],
+      "rpSpent": [
+        44.8,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 82,
+      "actions": 82,
+      "attacks": 71,
+      "casts": [
+        3,
+        7
+      ],
+      "rpSpent": [
+        21.6,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 70,
+      "casts": [
+        7,
+        3
+      ],
+      "rpSpent": [
+        56,
+        14.4
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 74,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        56,
+        36
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 98,
+      "actions": 98,
+      "attacks": 77,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        56,
+        42
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 87,
+      "actions": 87,
+      "attacks": 72,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        56,
+        44.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2056675779,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 77,
+      "casts": [
+        7,
+        8
+      ],
+      "rpSpent": [
+        44.8,
+        68
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        7
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 64,
+      "casts": [
+        3,
+        8
+      ],
+      "rpSpent": [
+        14.4,
+        68
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "life",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 87,
+      "actions": 87,
+      "attacks": 72,
+      "casts": [
+        3,
+        6
+      ],
+      "rpSpent": [
+        14.4,
+        45
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "life",
+      "result": 0.5,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 130,
+      "actions": 130,
+      "attacks": 75,
+      "casts": [
+        4,
+        7
+      ],
+      "rpSpent": [
+        31.2,
+        56
+      ],
+      "ragnarok": true,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "blood",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 86,
+      "actions": 86,
+      "attacks": 64,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        35,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "far",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 95,
+      "actions": 95,
+      "attacks": 72,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        68,
+        20.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "fate",
+      "result": 1,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 87,
+      "actions": 87,
+      "attacks": 72,
+      "casts": [
+        8,
+        3
+      ],
+      "rpSpent": [
+        68,
+        21.6
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "storm",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 62,
+      "actions": 62,
+      "attacks": 60,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        56,
+        44.8
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 2077485315,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "life",
+      "result": 0,
+      "source": "lifeLF5",
+      "rounds": null,
+      "turns": 92,
+      "actions": 92,
+      "attacks": 72,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        44.8,
+        56
+      ],
+      "ragnarok": false,
+      "sanctityDenied": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Jotunncide",
       "seed": 394502600,
       "firstColor": 0,
       "p1": "blood",
@@ -5119,6 +12620,11 @@
       "name": "Farseer Munin’s Guidance screen · M1-4",
       "seeds": 6,
       "note": "Selected ±90° reaction and 4 RP Huginn’s Sight vs Bloodcaller, S9 Stormweaver and R6 Fatebinder. Primary games only."
+    },
+    "lifeLF5": {
+      "name": "Lifekeeper · LF5 pilot and fresh validation",
+      "seeds": 18,
+      "note": "Selected full-health counterattack restriction + 5 RP Iðunn’s Blessing. Six original seeds and 12 fresh seeds, both roles against all four established kits; only LF5 primary games."
     }
   }
 }
